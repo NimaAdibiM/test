@@ -1,0 +1,9 @@
+﻿file_role,field,member_kind,json_type,occurrences
+reviews,images,array_element,object,91
+metadata,categories,array_element,string,3346
+metadata,description,array_element,string,2019
+metadata,details,object_value,object,675
+metadata,details,object_value,string,10387
+metadata,features,array_element,string,3712
+metadata,images,array_element,object,4243
+metadata,videos,array_element,object,3268

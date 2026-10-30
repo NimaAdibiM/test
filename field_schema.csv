@@ -1,0 +1,28 @@
+﻿file_role,field,json_type,type_occurrences,field_present_rows,object_rows,meaning,logical_role,expected_nonnull_raw_types,reference_type_deviation_nonnull_rows
+reviews,asin,string,1000,1000,1000,Identifier of the reviewed product variant,identifier,string,0
+reviews,helpful_vote,integer,1000,1000,1000,Cumulative helpful-vote count; event-time availability unverified,count,integer,0
+reviews,images,array,1000,1000,1000,Image descriptors provided with the review,nested,array,0
+reviews,parent_asin,string,1000,1000,1000,Product-parent ID used to join to metadata,join_key,string,0
+reviews,rating,number,1000,1000,1000,Star rating attached to a review,ordinal_rating,integer|number,0
+reviews,text,string,1000,1000,1000,Full text of a user's review,text,string,0
+reviews,timestamp,integer,1000,1000,1000,Review timestamp in Unix epoch units; confirm units separately,temporal,integer,0
+reviews,title,string,1000,1000,1000,Headline of a user's review,text,string,0
+reviews,user_id,string,1000,1000,1000,Reviewer identifier; not a real-world identity,identifier,string,0
+reviews,verified_purchase,boolean,1000,1000,1000,Whether the purchase is marked verified,binary,boolean,0
+metadata,average_rating,number,1000,1000,1000,Crawl-time product mean rating; not historical,numeric_aggregate,integer|number,0
+metadata,bought_together,null,1000,1000,1000,"Website-recommended product bundles, if present",nested,array,0
+metadata,categories,array,1000,1000,1000,Product category hierarchy,nested,array,0
+metadata,description,array,1000,1000,1000,Product description fragments,nested,array,0
+metadata,details,object,1000,1000,1000,Variable product attributes,nested,object,0
+metadata,features,array,1000,1000,1000,Bullet-point product features,nested,array,0
+metadata,images,array,1000,1000,1000,"Product image descriptors, NOT user review images",nested,array,0
+metadata,main_category,null,4,1000,1000,"Product category shown in metadata, not the filename category",categorical,string,0
+metadata,main_category,string,996,1000,1000,"Product category shown in metadata, not the filename category",categorical,string,0
+metadata,parent_asin,string,1000,1000,1000,Parent product ID; uniqueness checked separately,candidate_primary_key,string,0
+metadata,price,null,435,1000,1000,"Price in USD at crawl time, not historical price",numeric_snapshot,integer|number,0
+metadata,price,number,565,1000,1000,"Price in USD at crawl time, not historical price",numeric_snapshot,integer|number,0
+metadata,rating_number,integer,1000,1000,1000,Crawl-time product rating count; not historical,count_aggregate,integer,0
+metadata,store,null,11,1000,1000,Store name or label,categorical,string,0
+metadata,store,string,989,1000,1000,Store name or label,categorical,string,0
+metadata,title,string,1000,1000,1000,"Product title, NOT a review headline",text,string,0
+metadata,videos,array,1000,1000,1000,Product video descriptors,nested,array,0

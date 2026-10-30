@@ -1,0 +1,18 @@
+﻿metric,value
+time_field,timestamp
+grouping_field,parent_asin
+ordering,exact_raw_epoch_integer_within_each_parent
+timestamp_groups,1000
+review_rows_with_indexable_parent_and_convertible_timestamp,1000
+parents_with_duplicate_timestamps,0
+timestamp_groups_with_multiple_reviews,0
+review_rows_in_tied_timestamp_groups,0
+extra_timestamp_occurrences_after_first,0
+parents_with_at_least_15_timed_reviews_not_final_eligibility,0
+parents_with_tie_across_positions_5_and_6,0
+parents_with_tie_across_positions_15_and_16,0
+all_convertible_review_times_aligned_to_whole_seconds,False
+whole_second_aligned_convertible_rows,244
+total_convertible_review_rows,1000
+scan_scope,head_preview
+note,Ties are based on identical raw timestamps and exact nonblank parent IDs. Only successfully parsed review objects with a convertible timestamp and usable parent are eligible for tie counting. These counts do not establish which reviews qualify for the modeling task; no sorting or tie-breaking of individual reviews is performed.

@@ -1,0 +1,3392 @@
+{
+  "audit_version": "1.26.1-single-category-option",
+  "run_id": "20261030T064717Z_f038300c",
+  "scope": "head_preview",
+  "category": "Appliances",
+  "input_role": "dataset",
+  "started_utc": "2026-10-30T06:47:17.818487+00:00",
+  "completed_utc": "2026-10-30T06:47:17.943681+00:00",
+  "runtime": {
+    "python": "3.13.16",
+    "sqlite": "3.50.4",
+    "platform": "Windows-11-10.0.26200-SP0"
+  },
+  "effective_settings": {
+    "config_path": "C:\\Users\\User\\Documents\\amazon-reviews-analytics\\structure_appliances.json",
+    "batch_size": 25000,
+    "progress_every_lines": 100000,
+    "preview_lines": 1000,
+    "timestamp_unit": "ms",
+    "reference_start": "1996-05-01T00:00:00+00:00",
+    "reference_end_exclusive": "2023-10-01T00:00:00+00:00",
+    "audit_as_of_utc": "2026-10-30T06:47:17.815615+00:00"
+  },
+  "files": {
+    "reviews": {
+      "path": "C:\\Users\\User\\Documents\\amazon-reviews-analytics\\data\\raw\\Appliances.jsonl.gz",
+      "stored_bytes": 270209794,
+      "compression": "gzip",
+      "physical_lines_scanned": 1000,
+      "object_records": 1000,
+      "blank_lines": 0,
+      "parse_errors": 0,
+      "non_object_records": 0,
+      "error_line_examples": [],
+      "indexed_identifier_rows": {
+        "user_id": 1000,
+        "asin": 1000,
+        "parent_asin": 1000
+      },
+      "unindexed_identifier_rows": {},
+      "parse_error_reasons": {},
+      "modality_available_counts": {
+        "review_text": 1000,
+        "review_text_body": 1000,
+        "review_rating": 1000,
+        "review_images": 43,
+        "user_item_interaction": 1000,
+        "review_time": 1000
+      },
+      "temporal": {
+        "status": "audited_review_timestamp",
+        "field": "timestamp",
+        "meaning": "Publisher-documented time of a review; not purchase time",
+        "unit": "ms",
+        "unit_status": "configured_assumption_to_verify_on_local_data",
+        "timezone": "UTC",
+        "counts": {
+          "absent_key": 0,
+          "explicit_null": 0,
+          "wrong_raw_type": 0,
+          "outside_datetime_range": 0,
+          "convertible": 1000
+        },
+        "earliest_convertible_utc": "2009-09-27T16:08:41+00:00",
+        "latest_convertible_utc": "2023-03-14T02:44:35.407000+00:00",
+        "observed_span_days": 4915.441601933,
+        "reference_full_corpus_period": "May 1996 through September 2023",
+        "reference_period_scope": "publisher's entire Amazon Reviews'23 dataset, NOT this category",
+        "reference_start_inclusive_utc": "1996-05-01T00:00:00+00:00",
+        "reference_end_exclusive_utc": "2023-10-01T00:00:00+00:00",
+        "audit_as_of_utc": "2026-10-30T06:47:17.815615+00:00",
+        "plausibility_flags": {
+          "within_reference_window": 1000,
+          "outside_reference_window": 0,
+          "before_reference_start": 0,
+          "at_or_after_reference_end": 0,
+          "after_as_of": 0
+        },
+        "observed_range_scope": "only successfully parsed records in this scan",
+        "convertible_rows_with_indexable_parent": 1000,
+        "whole_second_aligned_convertible_rows": 244,
+        "whole_second_alignment_note": "Divisibility alone does not prove timestamp measurement precision",
+        "sort_timestamp_observed_rows": 0,
+        "note": "The publisher's schema documents timestamp, but its public sample uses sort_timestamp. This audit does not silently treat them as synonyms. The publisher's global date range is a plausibility reference, not a row filter or a proof that an out-of-window record is wrong. Future-time flags are relative to the recorded audit_as_of_utc."
+      },
+      "review_rows_with_usable_asin_parent_pair": 1000,
+      "unindexed_identifier_reasons": {
+        "user_id": {
+          "absent_key": 0,
+          "explicit_null": 0,
+          "wrong_type": 0,
+          "blank_string": 0,
+          "invalid_utf8": 0
+        },
+        "asin": {
+          "absent_key": 0,
+          "explicit_null": 0,
+          "wrong_type": 0,
+          "blank_string": 0,
+          "invalid_utf8": 0
+        },
+        "parent_asin": {
+          "absent_key": 0,
+          "explicit_null": 0,
+          "wrong_type": 0,
+          "blank_string": 0,
+          "invalid_utf8": 0
+        }
+      },
+      "indexed_identifier_surrounding_whitespace_rows": {
+        "user_id": 0,
+        "asin": 0,
+        "parent_asin": 0
+      },
+      "union_top_level_field_count": 10,
+      "observed_field_names": [
+        "asin",
+        "helpful_vote",
+        "images",
+        "parent_asin",
+        "rating",
+        "text",
+        "timestamp",
+        "title",
+        "user_id",
+        "verified_purchase"
+      ],
+      "documented_field_names": [
+        "asin",
+        "helpful_vote",
+        "images",
+        "parent_asin",
+        "rating",
+        "text",
+        "timestamp",
+        "title",
+        "user_id",
+        "verified_purchase"
+      ],
+      "documented_fields_not_observed_in_scan": [],
+      "additional_observed_field_names": [],
+      "keys_per_record_distribution": {
+        "10": 1000
+      },
+      "column_inventory": [
+        {
+          "field": "asin",
+          "documented_in_reference": true,
+          "observed_in_scanned_scope": true,
+          "present_rows": 1000,
+          "absent_rows": 0,
+          "explicit_null_rows": 0,
+          "blank_string_rows": 0,
+          "empty_array_rows": 0,
+          "empty_object_rows": 0,
+          "nonempty_value_rows": 1000,
+          "absent_or_null_percent": 0.0,
+          "present_percent_of_object_records": 100.0,
+          "logical_role": "identifier",
+          "meaning": "Identifier of the reviewed product variant",
+          "expected_nonnull_raw_types": [
+            "string"
+          ],
+          "observed_raw_type_counts": {
+            "string": 1000
+          },
+          "reference_type_deviation_nonnull_rows": 0
+        },
+        {
+          "field": "helpful_vote",
+          "documented_in_reference": true,
+          "observed_in_scanned_scope": true,
+          "present_rows": 1000,
+          "absent_rows": 0,
+          "explicit_null_rows": 0,
+          "blank_string_rows": 0,
+          "empty_array_rows": 0,
+          "empty_object_rows": 0,
+          "nonempty_value_rows": 1000,
+          "absent_or_null_percent": 0.0,
+          "present_percent_of_object_records": 100.0,
+          "logical_role": "count",
+          "meaning": "Cumulative helpful-vote count; event-time availability unverified",
+          "expected_nonnull_raw_types": [
+            "integer"
+          ],
+          "observed_raw_type_counts": {
+            "integer": 1000
+          },
+          "reference_type_deviation_nonnull_rows": 0
+        },
+        {
+          "field": "images",
+          "documented_in_reference": true,
+          "observed_in_scanned_scope": true,
+          "present_rows": 1000,
+          "absent_rows": 0,
+          "explicit_null_rows": 0,
+          "blank_string_rows": 0,
+          "empty_array_rows": 957,
+          "empty_object_rows": 0,
+          "nonempty_value_rows": 43,
+          "absent_or_null_percent": 0.0,
+          "present_percent_of_object_records": 100.0,
+          "logical_role": "nested",
+          "meaning": "Image descriptors provided with the review",
+          "expected_nonnull_raw_types": [
+            "array"
+          ],
+          "observed_raw_type_counts": {
+            "array": 1000
+          },
+          "reference_type_deviation_nonnull_rows": 0
+        },
+        {
+          "field": "parent_asin",
+          "documented_in_reference": true,
+          "observed_in_scanned_scope": true,
+          "present_rows": 1000,
+          "absent_rows": 0,
+          "explicit_null_rows": 0,
+          "blank_string_rows": 0,
+          "empty_array_rows": 0,
+          "empty_object_rows": 0,
+          "nonempty_value_rows": 1000,
+          "absent_or_null_percent": 0.0,
+          "present_percent_of_object_records": 100.0,
+          "logical_role": "join_key",
+          "meaning": "Product-parent ID used to join to metadata",
+          "expected_nonnull_raw_types": [
+            "string"
+          ],
+          "observed_raw_type_counts": {
+            "string": 1000
+          },
+          "reference_type_deviation_nonnull_rows": 0
+        },
+        {
+          "field": "rating",
+          "documented_in_reference": true,
+          "observed_in_scanned_scope": true,
+          "present_rows": 1000,
+          "absent_rows": 0,
+          "explicit_null_rows": 0,
+          "blank_string_rows": 0,
+          "empty_array_rows": 0,
+          "empty_object_rows": 0,
+          "nonempty_value_rows": 1000,
+          "absent_or_null_percent": 0.0,
+          "present_percent_of_object_records": 100.0,
+          "logical_role": "ordinal_rating",
+          "meaning": "Star rating attached to a review",
+          "expected_nonnull_raw_types": [
+            "integer",
+            "number"
+          ],
+          "observed_raw_type_counts": {
+            "number": 1000
+          },
+          "reference_type_deviation_nonnull_rows": 0
+        },
+        {
+          "field": "text",
+          "documented_in_reference": true,
+          "observed_in_scanned_scope": true,
+          "present_rows": 1000,
+          "absent_rows": 0,
+          "explicit_null_rows": 0,
+          "blank_string_rows": 0,
+          "empty_array_rows": 0,
+          "empty_object_rows": 0,
+          "nonempty_value_rows": 1000,
+          "absent_or_null_percent": 0.0,
+          "present_percent_of_object_records": 100.0,
+          "logical_role": "text",
+          "meaning": "Full text of a user's review",
+          "expected_nonnull_raw_types": [
+            "string"
+          ],
+          "observed_raw_type_counts": {
+            "string": 1000
+          },
+          "reference_type_deviation_nonnull_rows": 0
+        },
+        {
+          "field": "timestamp",
+          "documented_in_reference": true,
+          "observed_in_scanned_scope": true,
+          "present_rows": 1000,
+          "absent_rows": 0,
+          "explicit_null_rows": 0,
+          "blank_string_rows": 0,
+          "empty_array_rows": 0,
+          "empty_object_rows": 0,
+          "nonempty_value_rows": 1000,
+          "absent_or_null_percent": 0.0,
+          "present_percent_of_object_records": 100.0,
+          "logical_role": "temporal",
+          "meaning": "Review timestamp in Unix epoch units; confirm units separately",
+          "expected_nonnull_raw_types": [
+            "integer"
+          ],
+          "observed_raw_type_counts": {
+            "integer": 1000
+          },
+          "reference_type_deviation_nonnull_rows": 0
+        },
+        {
+          "field": "title",
+          "documented_in_reference": true,
+          "observed_in_scanned_scope": true,
+          "present_rows": 1000,
+          "absent_rows": 0,
+          "explicit_null_rows": 0,
+          "blank_string_rows": 0,
+          "empty_array_rows": 0,
+          "empty_object_rows": 0,
+          "nonempty_value_rows": 1000,
+          "absent_or_null_percent": 0.0,
+          "present_percent_of_object_records": 100.0,
+          "logical_role": "text",
+          "meaning": "Headline of a user's review",
+          "expected_nonnull_raw_types": [
+            "string"
+          ],
+          "observed_raw_type_counts": {
+            "string": 1000
+          },
+          "reference_type_deviation_nonnull_rows": 0
+        },
+        {
+          "field": "user_id",
+          "documented_in_reference": true,
+          "observed_in_scanned_scope": true,
+          "present_rows": 1000,
+          "absent_rows": 0,
+          "explicit_null_rows": 0,
+          "blank_string_rows": 0,
+          "empty_array_rows": 0,
+          "empty_object_rows": 0,
+          "nonempty_value_rows": 1000,
+          "absent_or_null_percent": 0.0,
+          "present_percent_of_object_records": 100.0,
+          "logical_role": "identifier",
+          "meaning": "Reviewer identifier; not a real-world identity",
+          "expected_nonnull_raw_types": [
+            "string"
+          ],
+          "observed_raw_type_counts": {
+            "string": 1000
+          },
+          "reference_type_deviation_nonnull_rows": 0
+        },
+        {
+          "field": "verified_purchase",
+          "documented_in_reference": true,
+          "observed_in_scanned_scope": true,
+          "present_rows": 1000,
+          "absent_rows": 0,
+          "explicit_null_rows": 0,
+          "blank_string_rows": 0,
+          "empty_array_rows": 0,
+          "empty_object_rows": 0,
+          "nonempty_value_rows": 1000,
+          "absent_or_null_percent": 0.0,
+          "present_percent_of_object_records": 100.0,
+          "logical_role": "binary",
+          "meaning": "Whether the purchase is marked verified",
+          "expected_nonnull_raw_types": [
+            "boolean"
+          ],
+          "observed_raw_type_counts": {
+            "boolean": 1000
+          },
+          "reference_type_deviation_nonnull_rows": 0
+        }
+      ],
+      "field_types": {
+        "asin": {
+          "string": 1000
+        },
+        "helpful_vote": {
+          "integer": 1000
+        },
+        "images": {
+          "array": 1000
+        },
+        "parent_asin": {
+          "string": 1000
+        },
+        "rating": {
+          "number": 1000
+        },
+        "text": {
+          "string": 1000
+        },
+        "timestamp": {
+          "integer": 1000
+        },
+        "title": {
+          "string": 1000
+        },
+        "user_id": {
+          "string": 1000
+        },
+        "verified_purchase": {
+          "boolean": 1000
+        }
+      },
+      "container_member_types": [
+        {
+          "field": "images",
+          "member_kind": "array_element",
+          "types": {
+            "object": 91
+          }
+        }
+      ],
+      "nested_containers": [
+        {
+          "field": "images",
+          "container_type": "array",
+          "container_rows": 1000,
+          "empty_rows": 957,
+          "total_items_or_keys": 91,
+          "max_size": 10,
+          "min_size": 0,
+          "mean_size": 0.091
+        }
+      ],
+      "nested_child_types": [
+        {
+          "field": "images",
+          "location": "array_object",
+          "child_key": "attachment_type",
+          "raw_type_occurrences": {
+            "string": 91
+          }
+        },
+        {
+          "field": "images",
+          "location": "array_object",
+          "child_key": "large_image_url",
+          "raw_type_occurrences": {
+            "string": 91
+          }
+        },
+        {
+          "field": "images",
+          "location": "array_object",
+          "child_key": "medium_image_url",
+          "raw_type_occurrences": {
+            "string": 91
+          }
+        },
+        {
+          "field": "images",
+          "location": "array_object",
+          "child_key": "small_image_url",
+          "raw_type_occurrences": {
+            "string": 91
+          }
+        }
+      ],
+      "nested_child_key_limit_per_field_and_location": 5000,
+      "nested_child_key_tracking_overflow": [],
+      "readable_json_values": 1000,
+      "excluded_from_object_records": 0,
+      "line_accounting_valid": true,
+      "reached_eof": false,
+      "has_structural_input_issues": false,
+      "scanned_content_sha256": "6e5ce91e627c1eb52471166a207b8b76b36e062835a544bcd793af4d743f1608",
+      "hash_scope": "Scanned decompressed bytes, including original line endings and BOM if present.",
+      "scan_mode": "head_preview",
+      "elapsed_seconds": 0.033
+    },
+    "metadata": {
+      "path": "C:\\Users\\User\\Documents\\amazon-reviews-analytics\\data\\raw\\meta_Appliances.jsonl.gz",
+      "stored_bytes": 66406659,
+      "compression": "gzip",
+      "physical_lines_scanned": 1000,
+      "object_records": 1000,
+      "blank_lines": 0,
+      "parse_errors": 0,
+      "non_object_records": 0,
+      "error_line_examples": [],
+      "indexed_identifier_rows": {
+        "parent_asin": 1000
+      },
+      "unindexed_identifier_rows": {},
+      "parse_error_reasons": {},
+      "modality_available_counts": {
+        "product_metadata": 1000,
+        "product_images": 1000,
+        "product_price": 565
+      },
+      "temporal": {
+        "status": "not_applicable_no_documented_review_timestamp",
+        "field": null,
+        "unit": null,
+        "note": "Product metadata is a crawl-time snapshot; no review timestamp is expected."
+      },
+      "review_rows_with_usable_asin_parent_pair": null,
+      "unindexed_identifier_reasons": {
+        "parent_asin": {
+          "absent_key": 0,
+          "explicit_null": 0,
+          "wrong_type": 0,
+          "blank_string": 0,
+          "invalid_utf8": 0
+        }
+      },
+      "indexed_identifier_surrounding_whitespace_rows": {
+        "parent_asin": 0
+      },
+      "union_top_level_field_count": 14,
+      "observed_field_names": [
+        "average_rating",
+        "bought_together",
+        "categories",
+        "description",
+        "details",
+        "features",
+        "images",
+        "main_category",
+        "parent_asin",
+        "price",
+        "rating_number",
+        "store",
+        "title",
+        "videos"
+      ],
+      "documented_field_names": [
+        "average_rating",
+        "bought_together",
+        "categories",
+        "description",
+        "details",
+        "features",
+        "images",
+        "main_category",
+        "parent_asin",
+        "price",
+        "rating_number",
+        "store",
+        "title",
+        "videos"
+      ],
+      "documented_fields_not_observed_in_scan": [],
+      "additional_observed_field_names": [],
+      "keys_per_record_distribution": {
+        "14": 1000
+      },
+      "column_inventory": [
+        {
+          "field": "average_rating",
+          "documented_in_reference": true,
+          "observed_in_scanned_scope": true,
+          "present_rows": 1000,
+          "absent_rows": 0,
+          "explicit_null_rows": 0,
+          "blank_string_rows": 0,
+          "empty_array_rows": 0,
+          "empty_object_rows": 0,
+          "nonempty_value_rows": 1000,
+          "absent_or_null_percent": 0.0,
+          "present_percent_of_object_records": 100.0,
+          "logical_role": "numeric_aggregate",
+          "meaning": "Crawl-time product mean rating; not historical",
+          "expected_nonnull_raw_types": [
+            "integer",
+            "number"
+          ],
+          "observed_raw_type_counts": {
+            "number": 1000
+          },
+          "reference_type_deviation_nonnull_rows": 0
+        },
+        {
+          "field": "bought_together",
+          "documented_in_reference": true,
+          "observed_in_scanned_scope": true,
+          "present_rows": 1000,
+          "absent_rows": 0,
+          "explicit_null_rows": 1000,
+          "blank_string_rows": 0,
+          "empty_array_rows": 0,
+          "empty_object_rows": 0,
+          "nonempty_value_rows": 0,
+          "absent_or_null_percent": 100.0,
+          "present_percent_of_object_records": 100.0,
+          "logical_role": "nested",
+          "meaning": "Website-recommended product bundles, if present",
+          "expected_nonnull_raw_types": [
+            "array"
+          ],
+          "observed_raw_type_counts": {
+            "null": 1000
+          },
+          "reference_type_deviation_nonnull_rows": 0
+        },
+        {
+          "field": "categories",
+          "documented_in_reference": true,
+          "observed_in_scanned_scope": true,
+          "present_rows": 1000,
+          "absent_rows": 0,
+          "explicit_null_rows": 0,
+          "blank_string_rows": 0,
+          "empty_array_rows": 34,
+          "empty_object_rows": 0,
+          "nonempty_value_rows": 966,
+          "absent_or_null_percent": 0.0,
+          "present_percent_of_object_records": 100.0,
+          "logical_role": "nested",
+          "meaning": "Product category hierarchy",
+          "expected_nonnull_raw_types": [
+            "array"
+          ],
+          "observed_raw_type_counts": {
+            "array": 1000
+          },
+          "reference_type_deviation_nonnull_rows": 0
+        },
+        {
+          "field": "description",
+          "documented_in_reference": true,
+          "observed_in_scanned_scope": true,
+          "present_rows": 1000,
+          "absent_rows": 0,
+          "explicit_null_rows": 0,
+          "blank_string_rows": 0,
+          "empty_array_rows": 327,
+          "empty_object_rows": 0,
+          "nonempty_value_rows": 673,
+          "absent_or_null_percent": 0.0,
+          "present_percent_of_object_records": 100.0,
+          "logical_role": "nested",
+          "meaning": "Product description fragments",
+          "expected_nonnull_raw_types": [
+            "array"
+          ],
+          "observed_raw_type_counts": {
+            "array": 1000
+          },
+          "reference_type_deviation_nonnull_rows": 0
+        },
+        {
+          "field": "details",
+          "documented_in_reference": true,
+          "observed_in_scanned_scope": true,
+          "present_rows": 1000,
+          "absent_rows": 0,
+          "explicit_null_rows": 0,
+          "blank_string_rows": 0,
+          "empty_array_rows": 0,
+          "empty_object_rows": 0,
+          "nonempty_value_rows": 1000,
+          "absent_or_null_percent": 0.0,
+          "present_percent_of_object_records": 100.0,
+          "logical_role": "nested",
+          "meaning": "Variable product attributes",
+          "expected_nonnull_raw_types": [
+            "object"
+          ],
+          "observed_raw_type_counts": {
+            "object": 1000
+          },
+          "reference_type_deviation_nonnull_rows": 0
+        },
+        {
+          "field": "features",
+          "documented_in_reference": true,
+          "observed_in_scanned_scope": true,
+          "present_rows": 1000,
+          "absent_rows": 0,
+          "explicit_null_rows": 0,
+          "blank_string_rows": 0,
+          "empty_array_rows": 157,
+          "empty_object_rows": 0,
+          "nonempty_value_rows": 843,
+          "absent_or_null_percent": 0.0,
+          "present_percent_of_object_records": 100.0,
+          "logical_role": "nested",
+          "meaning": "Bullet-point product features",
+          "expected_nonnull_raw_types": [
+            "array"
+          ],
+          "observed_raw_type_counts": {
+            "array": 1000
+          },
+          "reference_type_deviation_nonnull_rows": 0
+        },
+        {
+          "field": "images",
+          "documented_in_reference": true,
+          "observed_in_scanned_scope": true,
+          "present_rows": 1000,
+          "absent_rows": 0,
+          "explicit_null_rows": 0,
+          "blank_string_rows": 0,
+          "empty_array_rows": 0,
+          "empty_object_rows": 0,
+          "nonempty_value_rows": 1000,
+          "absent_or_null_percent": 0.0,
+          "present_percent_of_object_records": 100.0,
+          "logical_role": "nested",
+          "meaning": "Product image descriptors, NOT user review images",
+          "expected_nonnull_raw_types": [
+            "array"
+          ],
+          "observed_raw_type_counts": {
+            "array": 1000
+          },
+          "reference_type_deviation_nonnull_rows": 0
+        },
+        {
+          "field": "main_category",
+          "documented_in_reference": true,
+          "observed_in_scanned_scope": true,
+          "present_rows": 1000,
+          "absent_rows": 0,
+          "explicit_null_rows": 4,
+          "blank_string_rows": 0,
+          "empty_array_rows": 0,
+          "empty_object_rows": 0,
+          "nonempty_value_rows": 996,
+          "absent_or_null_percent": 0.4,
+          "present_percent_of_object_records": 100.0,
+          "logical_role": "categorical",
+          "meaning": "Product category shown in metadata, not the filename category",
+          "expected_nonnull_raw_types": [
+            "string"
+          ],
+          "observed_raw_type_counts": {
+            "null": 4,
+            "string": 996
+          },
+          "reference_type_deviation_nonnull_rows": 0
+        },
+        {
+          "field": "parent_asin",
+          "documented_in_reference": true,
+          "observed_in_scanned_scope": true,
+          "present_rows": 1000,
+          "absent_rows": 0,
+          "explicit_null_rows": 0,
+          "blank_string_rows": 0,
+          "empty_array_rows": 0,
+          "empty_object_rows": 0,
+          "nonempty_value_rows": 1000,
+          "absent_or_null_percent": 0.0,
+          "present_percent_of_object_records": 100.0,
+          "logical_role": "candidate_primary_key",
+          "meaning": "Parent product ID; uniqueness checked separately",
+          "expected_nonnull_raw_types": [
+            "string"
+          ],
+          "observed_raw_type_counts": {
+            "string": 1000
+          },
+          "reference_type_deviation_nonnull_rows": 0
+        },
+        {
+          "field": "price",
+          "documented_in_reference": true,
+          "observed_in_scanned_scope": true,
+          "present_rows": 1000,
+          "absent_rows": 0,
+          "explicit_null_rows": 435,
+          "blank_string_rows": 0,
+          "empty_array_rows": 0,
+          "empty_object_rows": 0,
+          "nonempty_value_rows": 565,
+          "absent_or_null_percent": 43.5,
+          "present_percent_of_object_records": 100.0,
+          "logical_role": "numeric_snapshot",
+          "meaning": "Price in USD at crawl time, not historical price",
+          "expected_nonnull_raw_types": [
+            "integer",
+            "number"
+          ],
+          "observed_raw_type_counts": {
+            "null": 435,
+            "number": 565
+          },
+          "reference_type_deviation_nonnull_rows": 0
+        },
+        {
+          "field": "rating_number",
+          "documented_in_reference": true,
+          "observed_in_scanned_scope": true,
+          "present_rows": 1000,
+          "absent_rows": 0,
+          "explicit_null_rows": 0,
+          "blank_string_rows": 0,
+          "empty_array_rows": 0,
+          "empty_object_rows": 0,
+          "nonempty_value_rows": 1000,
+          "absent_or_null_percent": 0.0,
+          "present_percent_of_object_records": 100.0,
+          "logical_role": "count_aggregate",
+          "meaning": "Crawl-time product rating count; not historical",
+          "expected_nonnull_raw_types": [
+            "integer"
+          ],
+          "observed_raw_type_counts": {
+            "integer": 1000
+          },
+          "reference_type_deviation_nonnull_rows": 0
+        },
+        {
+          "field": "store",
+          "documented_in_reference": true,
+          "observed_in_scanned_scope": true,
+          "present_rows": 1000,
+          "absent_rows": 0,
+          "explicit_null_rows": 11,
+          "blank_string_rows": 0,
+          "empty_array_rows": 0,
+          "empty_object_rows": 0,
+          "nonempty_value_rows": 989,
+          "absent_or_null_percent": 1.1,
+          "present_percent_of_object_records": 100.0,
+          "logical_role": "categorical",
+          "meaning": "Store name or label",
+          "expected_nonnull_raw_types": [
+            "string"
+          ],
+          "observed_raw_type_counts": {
+            "null": 11,
+            "string": 989
+          },
+          "reference_type_deviation_nonnull_rows": 0
+        },
+        {
+          "field": "title",
+          "documented_in_reference": true,
+          "observed_in_scanned_scope": true,
+          "present_rows": 1000,
+          "absent_rows": 0,
+          "explicit_null_rows": 0,
+          "blank_string_rows": 1,
+          "empty_array_rows": 0,
+          "empty_object_rows": 0,
+          "nonempty_value_rows": 999,
+          "absent_or_null_percent": 0.0,
+          "present_percent_of_object_records": 100.0,
+          "logical_role": "text",
+          "meaning": "Product title, NOT a review headline",
+          "expected_nonnull_raw_types": [
+            "string"
+          ],
+          "observed_raw_type_counts": {
+            "string": 1000
+          },
+          "reference_type_deviation_nonnull_rows": 0
+        },
+        {
+          "field": "videos",
+          "documented_in_reference": true,
+          "observed_in_scanned_scope": true,
+          "present_rows": 1000,
+          "absent_rows": 0,
+          "explicit_null_rows": 0,
+          "blank_string_rows": 0,
+          "empty_array_rows": 472,
+          "empty_object_rows": 0,
+          "nonempty_value_rows": 528,
+          "absent_or_null_percent": 0.0,
+          "present_percent_of_object_records": 100.0,
+          "logical_role": "nested",
+          "meaning": "Product video descriptors",
+          "expected_nonnull_raw_types": [
+            "array"
+          ],
+          "observed_raw_type_counts": {
+            "array": 1000
+          },
+          "reference_type_deviation_nonnull_rows": 0
+        }
+      ],
+      "field_types": {
+        "average_rating": {
+          "number": 1000
+        },
+        "bought_together": {
+          "null": 1000
+        },
+        "categories": {
+          "array": 1000
+        },
+        "description": {
+          "array": 1000
+        },
+        "details": {
+          "object": 1000
+        },
+        "features": {
+          "array": 1000
+        },
+        "images": {
+          "array": 1000
+        },
+        "main_category": {
+          "string": 996,
+          "null": 4
+        },
+        "parent_asin": {
+          "string": 1000
+        },
+        "price": {
+          "null": 435,
+          "number": 565
+        },
+        "rating_number": {
+          "integer": 1000
+        },
+        "store": {
+          "string": 989,
+          "null": 11
+        },
+        "title": {
+          "string": 1000
+        },
+        "videos": {
+          "array": 1000
+        }
+      },
+      "container_member_types": [
+        {
+          "field": "categories",
+          "member_kind": "array_element",
+          "types": {
+            "string": 3346
+          }
+        },
+        {
+          "field": "description",
+          "member_kind": "array_element",
+          "types": {
+            "string": 2019
+          }
+        },
+        {
+          "field": "details",
+          "member_kind": "object_value",
+          "types": {
+            "string": 10387,
+            "object": 675
+          }
+        },
+        {
+          "field": "features",
+          "member_kind": "array_element",
+          "types": {
+            "string": 3712
+          }
+        },
+        {
+          "field": "images",
+          "member_kind": "array_element",
+          "types": {
+            "object": 4243
+          }
+        },
+        {
+          "field": "videos",
+          "member_kind": "array_element",
+          "types": {
+            "object": 3268
+          }
+        }
+      ],
+      "nested_containers": [
+        {
+          "field": "categories",
+          "container_type": "array",
+          "container_rows": 1000,
+          "empty_rows": 34,
+          "total_items_or_keys": 3346,
+          "max_size": 5,
+          "min_size": 0,
+          "mean_size": 3.346
+        },
+        {
+          "field": "description",
+          "container_type": "array",
+          "container_rows": 1000,
+          "empty_rows": 327,
+          "total_items_or_keys": 2019,
+          "max_size": 62,
+          "min_size": 0,
+          "mean_size": 2.019
+        },
+        {
+          "field": "details",
+          "container_type": "object",
+          "container_rows": 1000,
+          "empty_rows": 0,
+          "total_items_or_keys": 11062,
+          "max_size": 31,
+          "min_size": 1,
+          "mean_size": 11.062
+        },
+        {
+          "field": "features",
+          "container_type": "array",
+          "container_rows": 1000,
+          "empty_rows": 157,
+          "total_items_or_keys": 3712,
+          "max_size": 11,
+          "min_size": 0,
+          "mean_size": 3.712
+        },
+        {
+          "field": "images",
+          "container_type": "array",
+          "container_rows": 1000,
+          "empty_rows": 0,
+          "total_items_or_keys": 4243,
+          "max_size": 12,
+          "min_size": 1,
+          "mean_size": 4.243
+        },
+        {
+          "field": "videos",
+          "container_type": "array",
+          "container_rows": 1000,
+          "empty_rows": 472,
+          "total_items_or_keys": 3268,
+          "max_size": 10,
+          "min_size": 0,
+          "mean_size": 3.268
+        }
+      ],
+      "nested_child_types": [
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Access Location",
+          "raw_type_occurrences": {
+            "string": 35
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Actuator Type",
+          "raw_type_occurrences": {
+            "string": 1
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Age Range (Description)",
+          "raw_type_occurrences": {
+            "string": 8
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Air Flow Capacity",
+          "raw_type_occurrences": {
+            "string": 11
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Airflow Displacement",
+          "raw_type_occurrences": {
+            "string": 10
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Alarm",
+          "raw_type_occurrences": {
+            "string": 1
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Amperage Capacity",
+          "raw_type_occurrences": {
+            "string": 1
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Annual Energy Consumption",
+          "raw_type_occurrences": {
+            "string": 2
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Are Batteries Included",
+          "raw_type_occurrences": {
+            "string": 1
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Assembled Diameter",
+          "raw_type_occurrences": {
+            "string": 1
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Assembly Required",
+          "raw_type_occurrences": {
+            "string": 1
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Assembly required",
+          "raw_type_occurrences": {
+            "string": 9
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Backlight",
+          "raw_type_occurrences": {
+            "string": 1
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Backspace",
+          "raw_type_occurrences": {
+            "string": 1
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Base Type",
+          "raw_type_occurrences": {
+            "string": 1
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Batteries",
+          "raw_type_occurrences": {
+            "string": 5
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Batteries Included?",
+          "raw_type_occurrences": {
+            "string": 455
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Batteries Required?",
+          "raw_type_occurrences": {
+            "string": 563
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Batteries required",
+          "raw_type_occurrences": {
+            "string": 40
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Battery Cell Type",
+          "raw_type_occurrences": {
+            "string": 1
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Bearing Number",
+          "raw_type_occurrences": {
+            "string": 2
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Best Sellers Rank",
+          "raw_type_occurrences": {
+            "object": 675
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Blade Material",
+          "raw_type_occurrences": {
+            "string": 1
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Brand",
+          "raw_type_occurrences": {
+            "string": 454
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Brand Name",
+          "raw_type_occurrences": {
+            "string": 193
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Bulb Base",
+          "raw_type_occurrences": {
+            "string": 1
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Bulb Shape Size",
+          "raw_type_occurrences": {
+            "string": 1
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Burner type",
+          "raw_type_occurrences": {
+            "string": 9
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Capacity",
+          "raw_type_occurrences": {
+            "string": 95
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Capacity Name",
+          "raw_type_occurrences": {
+            "string": 5
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Capacity Total",
+          "raw_type_occurrences": {
+            "string": 1
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Care instructions",
+          "raw_type_occurrences": {
+            "string": 1
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Center To Center Spacing",
+          "raw_type_occurrences": {
+            "string": 1
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Certification",
+          "raw_type_occurrences": {
+            "string": 40
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Closure Type",
+          "raw_type_occurrences": {
+            "string": 2
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Coffee Maker Type",
+          "raw_type_occurrences": {
+            "string": 1
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Color",
+          "raw_type_occurrences": {
+            "string": 307
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Color Name",
+          "raw_type_occurrences": {
+            "string": 1
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Color Temperature",
+          "raw_type_occurrences": {
+            "string": 1
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Compatible Device",
+          "raw_type_occurrences": {
+            "string": 13
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Compatible Devices",
+          "raw_type_occurrences": {
+            "string": 51
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Compatible Lubricant",
+          "raw_type_occurrences": {
+            "string": 2
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Configuration",
+          "raw_type_occurrences": {
+            "string": 19
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Connectivity Technology",
+          "raw_type_occurrences": {
+            "string": 6
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Connector Gender",
+          "raw_type_occurrences": {
+            "string": 2
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Connector Type",
+          "raw_type_occurrences": {
+            "string": 2
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Contains Liquid Contents",
+          "raw_type_occurrences": {
+            "string": 1
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Control Console",
+          "raw_type_occurrences": {
+            "string": 29
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Control Method",
+          "raw_type_occurrences": {
+            "string": 4
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Control Type",
+          "raw_type_occurrences": {
+            "string": 10
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Controller Type",
+          "raw_type_occurrences": {
+            "string": 5
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Controls Type",
+          "raw_type_occurrences": {
+            "string": 8
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Cooling Power",
+          "raw_type_occurrences": {
+            "string": 3
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Cooling Vents",
+          "raw_type_occurrences": {
+            "string": 1
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Cord Length",
+          "raw_type_occurrences": {
+            "string": 1
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Country of Origin",
+          "raw_type_occurrences": {
+            "string": 98
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Cover Included",
+          "raw_type_occurrences": {
+            "string": 1
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Current Rating",
+          "raw_type_occurrences": {
+            "string": 1
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Cutting Diameter",
+          "raw_type_occurrences": {
+            "string": 1
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Cycle Options",
+          "raw_type_occurrences": {
+            "string": 3
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Date First Available",
+          "raw_type_occurrences": {
+            "string": 944
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Defrost",
+          "raw_type_occurrences": {
+            "string": 8
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Defrost System",
+          "raw_type_occurrences": {
+            "string": 4
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Department",
+          "raw_type_occurrences": {
+            "string": 9
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Diameter",
+          "raw_type_occurrences": {
+            "string": 1
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Display Type",
+          "raw_type_occurrences": {
+            "string": 5
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Domestic Shipping",
+          "raw_type_occurrences": {
+            "string": 23
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Door Hinges",
+          "raw_type_occurrences": {
+            "string": 11
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Door Material Type",
+          "raw_type_occurrences": {
+            "string": 8
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Door Orientation",
+          "raw_type_occurrences": {
+            "string": 1
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Drawer Type",
+          "raw_type_occurrences": {
+            "string": 5
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Duration",
+          "raw_type_occurrences": {
+            "string": 35
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Efficiency",
+          "raw_type_occurrences": {
+            "string": 14
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Energy Star",
+          "raw_type_occurrences": {
+            "string": 1
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Exterior",
+          "raw_type_occurrences": {
+            "string": 1
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Exterior Finish",
+          "raw_type_occurrences": {
+            "string": 7
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "External Testing Certification",
+          "raw_type_occurrences": {
+            "string": 50
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Fabric Type",
+          "raw_type_occurrences": {
+            "string": 1
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Filter Type",
+          "raw_type_occurrences": {
+            "string": 1
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Finish",
+          "raw_type_occurrences": {
+            "string": 35
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Finish Type",
+          "raw_type_occurrences": {
+            "string": 83
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Finish types",
+          "raw_type_occurrences": {
+            "string": 6
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Fit Type",
+          "raw_type_occurrences": {
+            "string": 2
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Floor Area",
+          "raw_type_occurrences": {
+            "string": 1
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Flow Rate",
+          "raw_type_occurrences": {
+            "string": 1
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Form Factor",
+          "raw_type_occurrences": {
+            "string": 56
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Freezer Capacity",
+          "raw_type_occurrences": {
+            "string": 4
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Fuel Type",
+          "raw_type_occurrences": {
+            "string": 12
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Fuel type",
+          "raw_type_occurrences": {
+            "string": 24
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Grip Material",
+          "raw_type_occurrences": {
+            "string": 1
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Handle Material",
+          "raw_type_occurrences": {
+            "string": 19
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Handle Type",
+          "raw_type_occurrences": {
+            "string": 17
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Handle/Lever Placement",
+          "raw_type_occurrences": {
+            "string": 2
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Heater Surface Material",
+          "raw_type_occurrences": {
+            "string": 6
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Heating Elements",
+          "raw_type_occurrences": {
+            "string": 10
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Heating Method",
+          "raw_type_occurrences": {
+            "string": 2
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Horsepower",
+          "raw_type_occurrences": {
+            "string": 3
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Hose Length",
+          "raw_type_occurrences": {
+            "string": 1
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Human Interface Input",
+          "raw_type_occurrences": {
+            "string": 16
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Ice storage",
+          "raw_type_occurrences": {
+            "string": 1
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Ignition System Type",
+          "raw_type_occurrences": {
+            "string": 11
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Import",
+          "raw_type_occurrences": {
+            "string": 6
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Incandescent Equivalent Wattage",
+          "raw_type_occurrences": {
+            "string": 1
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Included Components",
+          "raw_type_occurrences": {
+            "string": 162
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Input Current",
+          "raw_type_occurrences": {
+            "string": 2
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Installation Method",
+          "raw_type_occurrences": {
+            "string": 10
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Installation Type",
+          "raw_type_occurrences": {
+            "string": 77
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "International Protection Rating",
+          "raw_type_occurrences": {
+            "string": 1
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "International Shipping",
+          "raw_type_occurrences": {
+            "string": 23
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Is Discontinued By Manufacturer",
+          "raw_type_occurrences": {
+            "string": 390
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Is Dishwasher Safe",
+          "raw_type_occurrences": {
+            "string": 2
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Is Microwaveable",
+          "raw_type_occurrences": {
+            "string": 2
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Is Oven Safe",
+          "raw_type_occurrences": {
+            "string": 1
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Item Depth",
+          "raw_type_occurrences": {
+            "string": 2
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Item Dimensions  LxWxH",
+          "raw_type_occurrences": {
+            "string": 1
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Item Dimensions LxWxH",
+          "raw_type_occurrences": {
+            "string": 48
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Item Form",
+          "raw_type_occurrences": {
+            "string": 1
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Item Length",
+          "raw_type_occurrences": {
+            "string": 3
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Item Package Dimensions L x W x H",
+          "raw_type_occurrences": {
+            "string": 2
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Item Package Quantity",
+          "raw_type_occurrences": {
+            "string": 308
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Item Weight",
+          "raw_type_occurrences": {
+            "string": 812
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Item model number",
+          "raw_type_occurrences": {
+            "string": 644
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Light Color",
+          "raw_type_occurrences": {
+            "string": 1
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Light Type",
+          "raw_type_occurrences": {
+            "string": 3
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Lighting",
+          "raw_type_occurrences": {
+            "string": 5
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "MERV Rating",
+          "raw_type_occurrences": {
+            "string": 1
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Manufacturer",
+          "raw_type_occurrences": {
+            "string": 695
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Manufacturer Part Number",
+          "raw_type_occurrences": {
+            "string": 6
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Manufacturer Warranty",
+          "raw_type_occurrences": {
+            "string": 9
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Material",
+          "raw_type_occurrences": {
+            "string": 265
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Material Feature",
+          "raw_type_occurrences": {
+            "string": 1
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Material Type",
+          "raw_type_occurrences": {
+            "string": 81
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Max Number of Supported Devices",
+          "raw_type_occurrences": {
+            "string": 1
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Max Spin Speed",
+          "raw_type_occurrences": {
+            "string": 10
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Maximum Power",
+          "raw_type_occurrences": {
+            "string": 1
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Maximum Pressure",
+          "raw_type_occurrences": {
+            "string": 3
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Maximum Rotational Speed",
+          "raw_type_occurrences": {
+            "string": 5
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Measurement Accuracy",
+          "raw_type_occurrences": {
+            "string": 1
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Measurement System",
+          "raw_type_occurrences": {
+            "string": 3
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Metal Type",
+          "raw_type_occurrences": {
+            "string": 3
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Model",
+          "raw_type_occurrences": {
+            "string": 2
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Model Info",
+          "raw_type_occurrences": {
+            "string": 111
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Model Name",
+          "raw_type_occurrences": {
+            "string": 43
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Mounting Type",
+          "raw_type_occurrences": {
+            "string": 21
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "National Stock Number",
+          "raw_type_occurrences": {
+            "string": 5
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Noise",
+          "raw_type_occurrences": {
+            "string": 22
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Noise Level",
+          "raw_type_occurrences": {
+            "string": 2
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Number Of Pieces",
+          "raw_type_occurrences": {
+            "string": 27
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Number of Batteries",
+          "raw_type_occurrences": {
+            "string": 1
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Number of Doors",
+          "raw_type_occurrences": {
+            "string": 18
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Number of Handles",
+          "raw_type_occurrences": {
+            "string": 1
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Number of Items",
+          "raw_type_occurrences": {
+            "string": 24
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Number of Pieces",
+          "raw_type_occurrences": {
+            "string": 61
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Number of Positions",
+          "raw_type_occurrences": {
+            "string": 1
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Number of Programs",
+          "raw_type_occurrences": {
+            "string": 1
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Number of Sets",
+          "raw_type_occurrences": {
+            "string": 2
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Number of Speeds",
+          "raw_type_occurrences": {
+            "string": 2
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Number of pieces",
+          "raw_type_occurrences": {
+            "string": 8
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "OEM Part Number",
+          "raw_type_occurrences": {
+            "string": 1
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Operating Voltage",
+          "raw_type_occurrences": {
+            "string": 1
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Operation Mode",
+          "raw_type_occurrences": {
+            "string": 7
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Option Cycles",
+          "raw_type_occurrences": {
+            "string": 5
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Other display features",
+          "raw_type_occurrences": {
+            "string": 1
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Outer Material",
+          "raw_type_occurrences": {
+            "string": 2
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Outlet Connection Type",
+          "raw_type_occurrences": {
+            "string": 1
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Outside Diameter",
+          "raw_type_occurrences": {
+            "string": 1
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Oven Cooking Mode",
+          "raw_type_occurrences": {
+            "string": 1
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Package Dimensions",
+          "raw_type_occurrences": {
+            "string": 365
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Package Type",
+          "raw_type_occurrences": {
+            "string": 6
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Package Weight",
+          "raw_type_occurrences": {
+            "string": 2
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Part Number",
+          "raw_type_occurrences": {
+            "string": 682
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Pattern",
+          "raw_type_occurrences": {
+            "string": 32
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Plug Format",
+          "raw_type_occurrences": {
+            "string": 1
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Position",
+          "raw_type_occurrences": {
+            "string": 1
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Power Source",
+          "raw_type_occurrences": {
+            "string": 39
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Pre-printed",
+          "raw_type_occurrences": {
+            "string": 1
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Product Benefits",
+          "raw_type_occurrences": {
+            "string": 11
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Product Care Instructions",
+          "raw_type_occurrences": {
+            "string": 5
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Product Dimensions",
+          "raw_type_occurrences": {
+            "string": 501
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Product Grade",
+          "raw_type_occurrences": {
+            "string": 1
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Recommended Uses For Product",
+          "raw_type_occurrences": {
+            "string": 5
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Refrigerant",
+          "raw_type_occurrences": {
+            "string": 18
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Refrigerator Fresh Food Capacity",
+          "raw_type_occurrences": {
+            "string": 2
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Reusability",
+          "raw_type_occurrences": {
+            "string": 13
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Room Type",
+          "raw_type_occurrences": {
+            "string": 12
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Runtime",
+          "raw_type_occurrences": {
+            "string": 1
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Scent",
+          "raw_type_occurrences": {
+            "string": 2
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Seasonal Energy Efficiency Ratio (SEER)",
+          "raw_type_occurrences": {
+            "string": 2
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Shape",
+          "raw_type_occurrences": {
+            "string": 94
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Shelf Type",
+          "raw_type_occurrences": {
+            "string": 15
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Shelves",
+          "raw_type_occurrences": {
+            "string": 8
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Size",
+          "raw_type_occurrences": {
+            "string": 86
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Sound Level",
+          "raw_type_occurrences": {
+            "string": 4
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Special Feature",
+          "raw_type_occurrences": {
+            "string": 87
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Special Features",
+          "raw_type_occurrences": {
+            "string": 88
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Specific instructions for use",
+          "raw_type_occurrences": {
+            "string": 1
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Specification Met",
+          "raw_type_occurrences": {
+            "string": 2
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Specifications",
+          "raw_type_occurrences": {
+            "string": 2
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Speed",
+          "raw_type_occurrences": {
+            "string": 2
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Sport",
+          "raw_type_occurrences": {
+            "string": 1
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Standard Cycles",
+          "raw_type_occurrences": {
+            "string": 25
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Style",
+          "raw_type_occurrences": {
+            "string": 68
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Suggested Users",
+          "raw_type_occurrences": {
+            "string": 1
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Surface Recommendation",
+          "raw_type_occurrences": {
+            "string": 2
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Switch Type",
+          "raw_type_occurrences": {
+            "string": 1
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Theme",
+          "raw_type_occurrences": {
+            "string": 3
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Thickness",
+          "raw_type_occurrences": {
+            "string": 1
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Thread Size",
+          "raw_type_occurrences": {
+            "string": 1
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Thread Type",
+          "raw_type_occurrences": {
+            "string": 1
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Top Style",
+          "raw_type_occurrences": {
+            "string": 1
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Type of Bulb",
+          "raw_type_occurrences": {
+            "string": 3
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "UPC",
+          "raw_type_occurrences": {
+            "string": 2
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Unit Count",
+          "raw_type_occurrences": {
+            "string": 42
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Upper Temperature Rating",
+          "raw_type_occurrences": {
+            "string": 5
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Usage",
+          "raw_type_occurrences": {
+            "string": 15
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Vehicle Service Type",
+          "raw_type_occurrences": {
+            "string": 4
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Voltage",
+          "raw_type_occurrences": {
+            "string": 100
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Warranty Description",
+          "raw_type_occurrences": {
+            "string": 40
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Water Consumption",
+          "raw_type_occurrences": {
+            "string": 1
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Wattage",
+          "raw_type_occurrences": {
+            "string": 40
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Wheel Backspacing",
+          "raw_type_occurrences": {
+            "string": 1
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Wheel Size",
+          "raw_type_occurrences": {
+            "string": 1
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "Wheel Width",
+          "raw_type_occurrences": {
+            "string": 1
+          }
+        },
+        {
+          "field": "details",
+          "location": "object",
+          "child_key": "With Lid",
+          "raw_type_occurrences": {
+            "string": 5
+          }
+        },
+        {
+          "field": "images",
+          "location": "array_object",
+          "child_key": "hi_res",
+          "raw_type_occurrences": {
+            "null": 431,
+            "string": 3812
+          }
+        },
+        {
+          "field": "images",
+          "location": "array_object",
+          "child_key": "large",
+          "raw_type_occurrences": {
+            "string": 4243
+          }
+        },
+        {
+          "field": "images",
+          "location": "array_object",
+          "child_key": "thumb",
+          "raw_type_occurrences": {
+            "string": 4243
+          }
+        },
+        {
+          "field": "images",
+          "location": "array_object",
+          "child_key": "variant",
+          "raw_type_occurrences": {
+            "string": 4243
+          }
+        },
+        {
+          "field": "videos",
+          "location": "array_object",
+          "child_key": "title",
+          "raw_type_occurrences": {
+            "string": 3268
+          }
+        },
+        {
+          "field": "videos",
+          "location": "array_object",
+          "child_key": "url",
+          "raw_type_occurrences": {
+            "string": 3268
+          }
+        },
+        {
+          "field": "videos",
+          "location": "array_object",
+          "child_key": "user_id",
+          "raw_type_occurrences": {
+            "string": 3268
+          }
+        }
+      ],
+      "nested_child_key_limit_per_field_and_location": 5000,
+      "nested_child_key_tracking_overflow": [],
+      "readable_json_values": 1000,
+      "excluded_from_object_records": 0,
+      "line_accounting_valid": true,
+      "reached_eof": false,
+      "has_structural_input_issues": false,
+      "scanned_content_sha256": "fc7acd5d0277afe4486f771c1287ea01d2b8bb52182a4bc268465a5856cf9009",
+      "hash_scope": "Scanned decompressed bytes, including original line endings and BOM if present.",
+      "scan_mode": "head_preview",
+      "elapsed_seconds": 0.05
+    }
+  },
+  "identifiers": {
+    "review_users": {
+      "distinct_indexable_values": 625,
+      "indexed_row_occurrences": 1000,
+      "object_rows_denominator": 1000,
+      "rows_without_indexable_id": 0,
+      "absent_key_rows": 0,
+      "explicit_null_rows": 0,
+      "wrong_type_rows": 0,
+      "blank_string_rows": 0,
+      "invalid_utf8_rows": 0,
+      "indexed_with_surrounding_whitespace_rows": 0,
+      "indexable_percent_of_object_rows": 100.0,
+      "values_occurring_more_than_once": 187,
+      "repeated_occurrences_after_first": 375
+    },
+    "review_asins": {
+      "distinct_indexable_values": 870,
+      "indexed_row_occurrences": 1000,
+      "object_rows_denominator": 1000,
+      "rows_without_indexable_id": 0,
+      "absent_key_rows": 0,
+      "explicit_null_rows": 0,
+      "wrong_type_rows": 0,
+      "blank_string_rows": 0,
+      "invalid_utf8_rows": 0,
+      "indexed_with_surrounding_whitespace_rows": 0,
+      "indexable_percent_of_object_rows": 100.0,
+      "values_occurring_more_than_once": 90,
+      "repeated_occurrences_after_first": 130
+    },
+    "review_products": {
+      "distinct_indexable_values": 829,
+      "indexed_row_occurrences": 1000,
+      "object_rows_denominator": 1000,
+      "rows_without_indexable_id": 0,
+      "absent_key_rows": 0,
+      "explicit_null_rows": 0,
+      "wrong_type_rows": 0,
+      "blank_string_rows": 0,
+      "invalid_utf8_rows": 0,
+      "indexed_with_surrounding_whitespace_rows": 0,
+      "indexable_percent_of_object_rows": 100.0,
+      "values_occurring_more_than_once": 109,
+      "repeated_occurrences_after_first": 171
+    },
+    "metadata_products": {
+      "distinct_indexable_values": 1000,
+      "indexed_row_occurrences": 1000,
+      "object_rows_denominator": 1000,
+      "rows_without_indexable_id": 0,
+      "absent_key_rows": 0,
+      "explicit_null_rows": 0,
+      "wrong_type_rows": 0,
+      "blank_string_rows": 0,
+      "invalid_utf8_rows": 0,
+      "indexed_with_surrounding_whitespace_rows": 0,
+      "indexable_percent_of_object_rows": 100.0,
+      "values_occurring_more_than_once": 0,
+      "repeated_occurrences_after_first": 0
+    }
+  },
+  "identifier_definitions": [
+    {
+      "file_role": "reviews",
+      "source_field": "user_id",
+      "analytical_role": "identifier",
+      "meaning": "Reviewer identifier; not a real-world identity",
+      "index_table": "review_users"
+    },
+    {
+      "file_role": "reviews",
+      "source_field": "asin",
+      "analytical_role": "identifier",
+      "meaning": "Identifier of the reviewed product variant",
+      "index_table": "review_asins"
+    },
+    {
+      "file_role": "reviews",
+      "source_field": "parent_asin",
+      "analytical_role": "join_key",
+      "meaning": "Product-parent ID used to join to metadata",
+      "index_table": "review_products"
+    },
+    {
+      "file_role": "metadata",
+      "source_field": "parent_asin",
+      "analytical_role": "candidate_primary_key",
+      "meaning": "Parent product ID; uniqueness checked separately",
+      "index_table": "metadata_products"
+    }
+  ],
+  "relationships": {
+    "review_join_field": "parent_asin",
+    "metadata_join_field": "parent_asin",
+    "join_comparison": "exact_string_equality_no_normalization",
+    "shared_product_ids": 14,
+    "review_product_ids_without_metadata": 815,
+    "metadata_product_ids_without_reviews": 986,
+    "review_rows_with_matching_metadata_id": 22,
+    "metadata_ids_with_multiple_rows": 0,
+    "max_metadata_rows_per_product_id": 1,
+    "distinct_asin_parent_pairs": 870,
+    "review_rows_with_usable_asin_parent_pair": 1000,
+    "review_rows_without_usable_asin_parent_pair": 0,
+    "distinct_asins_with_parent_link": 870,
+    "distinct_parents_with_asin_link": 829,
+    "asin_parent_pairs_occurring_more_than_once": 90,
+    "asins_linked_to_multiple_parents": 0,
+    "parents_linked_to_multiple_asins": 35,
+    "potential_inner_join_rows": 22,
+    "matched_share_of_reviews_with_indexable_product_id": 0.022,
+    "metadata_key_unique_among_indexable_ids": true,
+    "metadata_key_complete_in_scanned_scope": true,
+    "metadata_parent_key_unique_and_complete_in_scanned_scope": true,
+    "metadata_rows_without_usable_parent_key": 0,
+    "metadata_extra_rows_after_first_per_parent": 0,
+    "review_rows_matching_multiple_metadata_rows": 0,
+    "extra_inner_join_rows_from_metadata_repetition": 0,
+    "potential_left_join_rows": 1000,
+    "review_object_rows_denominator": 1000,
+    "review_rows_with_usable_parent_id": 1000,
+    "review_rows_without_usable_parent_id": 0,
+    "review_rows_with_usable_parent_but_no_metadata": 978,
+    "review_rows_without_metadata_match_total": 978,
+    "review_distinct_usable_parent_ids_denominator": 829,
+    "metadata_distinct_usable_parent_ids_denominator": 1000,
+    "matched_percent_of_all_review_object_rows": 2.2,
+    "matched_percent_of_review_rows_with_usable_parent_id": 2.2,
+    "matched_percent_of_distinct_review_parent_ids": 1.688782,
+    "both_input_files_reached_eof": false,
+    "coverage_scope_note": "Coverage applies only to parsed JSON-object rows in these two scanned inputs. Preview or independently sampled files cannot establish full-dataset coverage. Numerators count original review rows, before any join multiplication; unusable parent IDs are not matched or normalized.",
+    "interpretation": "All results refer to scanned objects only; preview mode does not establish full-file key uniqueness or completeness. Multiple metadata rows for one parent may multiply joined review rows, but do not prove full-record duplicates. Join row counts are projected without materializing a join."
+  },
+  "temporal_ordering": {
+    "time_field": "timestamp",
+    "grouping_field": "parent_asin",
+    "ordering": "exact_raw_epoch_integer_within_each_parent",
+    "timestamp_groups": 1000,
+    "review_rows_with_indexable_parent_and_convertible_timestamp": 1000,
+    "parents_with_duplicate_timestamps": 0,
+    "timestamp_groups_with_multiple_reviews": 0,
+    "review_rows_in_tied_timestamp_groups": 0,
+    "extra_timestamp_occurrences_after_first": 0,
+    "parents_with_at_least_15_timed_reviews_not_final_eligibility": 0,
+    "parents_with_tie_across_positions_5_and_6": 0,
+    "parents_with_tie_across_positions_15_and_16": 0,
+    "all_convertible_review_times_aligned_to_whole_seconds": false,
+    "whole_second_aligned_convertible_rows": 244,
+    "total_convertible_review_rows": 1000,
+    "scan_scope": "head_preview",
+    "note": "Ties are based on identical raw timestamps and exact nonblank parent IDs. Only successfully parsed review objects with a convertible timestamp and usable parent are eligible for tie counting. These counts do not establish which reviews qualify for the modeling task; no sorting or tie-breaking of individual reviews is performed."
+  },
+  "modality_inventory": [
+    {
+      "modality": "review_text",
+      "source_file_role": "reviews",
+      "source_unit": "review_record",
+      "source_fields": [
+        "title",
+        "text"
+      ],
+      "observed_fields_in_scan": [
+        "title",
+        "text"
+      ],
+      "not_observed_in_scan": [],
+      "source_field_status": "all_fields_observed_in_scan",
+      "source_object_rows": 1000,
+      "requires_review_metadata_join": false,
+      "join_field": null,
+      "review_rows_with_any_metadata_match": null,
+      "meaning_and_limitations": "Review headline/body; one or both can be missing, null or blank.",
+      "availability_note": "A source field being observed even once is NOT proof of availability for every sample. Metadata joins alone do not guarantee the specific product field is usable. S22 will count modality availability."
+    },
+    {
+      "modality": "review_rating",
+      "source_file_role": "reviews",
+      "source_unit": "review_record",
+      "source_fields": [
+        "rating"
+      ],
+      "observed_fields_in_scan": [
+        "rating"
+      ],
+      "not_observed_in_scan": [],
+      "source_field_status": "all_fields_observed_in_scan",
+      "source_object_rows": 1000,
+      "requires_review_metadata_join": false,
+      "join_field": null,
+      "review_rows_with_any_metadata_match": null,
+      "meaning_and_limitations": "The rating of this review; not the product-page average rating.",
+      "availability_note": "A source field being observed even once is NOT proof of availability for every sample. Metadata joins alone do not guarantee the specific product field is usable. S22 will count modality availability."
+    },
+    {
+      "modality": "review_images",
+      "source_file_role": "reviews",
+      "source_unit": "review_record",
+      "source_fields": [
+        "images"
+      ],
+      "observed_fields_in_scan": [
+        "images"
+      ],
+      "not_observed_in_scan": [],
+      "source_field_status": "all_fields_observed_in_scan",
+      "source_object_rows": 1000,
+      "requires_review_metadata_join": false,
+      "join_field": null,
+      "review_rows_with_any_metadata_match": null,
+      "meaning_and_limitations": "Descriptors and URLs of reviewer-posted images; actual media is not validated.",
+      "availability_note": "A source field being observed even once is NOT proof of availability for every sample. Metadata joins alone do not guarantee the specific product field is usable. S22 will count modality availability."
+    },
+    {
+      "modality": "review_time",
+      "source_file_role": "reviews",
+      "source_unit": "review_record",
+      "source_fields": [
+        "timestamp"
+      ],
+      "observed_fields_in_scan": [
+        "timestamp"
+      ],
+      "not_observed_in_scan": [],
+      "source_field_status": "all_fields_observed_in_scan",
+      "source_object_rows": 1000,
+      "requires_review_metadata_join": false,
+      "join_field": null,
+      "review_rows_with_any_metadata_match": null,
+      "meaning_and_limitations": "Review event time; conversion and unit assumptions are audited separately.",
+      "availability_note": "A source field being observed even once is NOT proof of availability for every sample. Metadata joins alone do not guarantee the specific product field is usable. S22 will count modality availability."
+    },
+    {
+      "modality": "user_item_interaction",
+      "source_file_role": "reviews",
+      "source_unit": "review_record",
+      "source_fields": [
+        "user_id",
+        "asin",
+        "parent_asin",
+        "verified_purchase",
+        "helpful_vote"
+      ],
+      "observed_fields_in_scan": [
+        "user_id",
+        "asin",
+        "parent_asin",
+        "verified_purchase",
+        "helpful_vote"
+      ],
+      "not_observed_in_scan": [],
+      "source_field_status": "all_fields_observed_in_scan",
+      "source_object_rows": 1000,
+      "requires_review_metadata_join": false,
+      "join_field": null,
+      "review_rows_with_any_metadata_match": null,
+      "meaning_and_limitations": "A collected review is a user-item interaction; this is not a clickstream or a complete history of purchases or votes.",
+      "availability_note": "A source field being observed even once is NOT proof of availability for every sample. Metadata joins alone do not guarantee the specific product field is usable. S22 will count modality availability."
+    },
+    {
+      "modality": "product_metadata",
+      "source_file_role": "metadata",
+      "source_unit": "metadata_product_record",
+      "source_fields": [
+        "main_category",
+        "title",
+        "features",
+        "description",
+        "store",
+        "categories",
+        "details",
+        "bought_together",
+        "videos",
+        "average_rating",
+        "rating_number"
+      ],
+      "observed_fields_in_scan": [
+        "main_category",
+        "title",
+        "features",
+        "description",
+        "store",
+        "categories",
+        "details",
+        "bought_together",
+        "videos",
+        "average_rating",
+        "rating_number"
+      ],
+      "not_observed_in_scan": [],
+      "source_field_status": "all_fields_observed_in_scan",
+      "source_object_rows": 1000,
+      "requires_review_metadata_join": true,
+      "join_field": "parent_asin",
+      "review_rows_with_any_metadata_match": 22,
+      "meaning_and_limitations": "Product-page/crawl-time metadata. average_rating and rating_number are current aggregates and must NOT be assumed available at earlier review times.",
+      "availability_note": "A source field being observed even once is NOT proof of availability for every sample. Metadata joins alone do not guarantee the specific product field is usable. S22 will count modality availability."
+    },
+    {
+      "modality": "product_images",
+      "source_file_role": "metadata",
+      "source_unit": "metadata_product_record",
+      "source_fields": [
+        "images"
+      ],
+      "observed_fields_in_scan": [
+        "images"
+      ],
+      "not_observed_in_scan": [],
+      "source_field_status": "all_fields_observed_in_scan",
+      "source_object_rows": 1000,
+      "requires_review_metadata_join": true,
+      "join_field": "parent_asin",
+      "review_rows_with_any_metadata_match": 22,
+      "meaning_and_limitations": "Product-page image descriptors and URLs; different from review images.",
+      "availability_note": "A source field being observed even once is NOT proof of availability for every sample. Metadata joins alone do not guarantee the specific product field is usable. S22 will count modality availability."
+    },
+    {
+      "modality": "product_price",
+      "source_file_role": "metadata",
+      "source_unit": "metadata_product_record",
+      "source_fields": [
+        "price"
+      ],
+      "observed_fields_in_scan": [
+        "price"
+      ],
+      "not_observed_in_scan": [],
+      "source_field_status": "all_fields_observed_in_scan",
+      "source_object_rows": 1000,
+      "requires_review_metadata_join": true,
+      "join_field": "parent_asin",
+      "review_rows_with_any_metadata_match": 22,
+      "meaning_and_limitations": "Product-page crawl-time price, not the price at each review timestamp.",
+      "availability_note": "A source field being observed even once is NOT proof of availability for every sample. Metadata joins alone do not guarantee the specific product field is usable. S22 will count modality availability."
+    }
+  ],
+  "modality_coverage": [
+    {
+      "modality": "review_text",
+      "measurement_level": "review_record",
+      "available_records": 1000,
+      "denominator_records": 1000,
+      "unavailable_records": 0,
+      "available_percent": 100.0,
+      "unambiguous_available_records": null,
+      "unambiguous_available_percent": null,
+      "operational_definition": "nonblank review title OR body",
+      "scan_scope": "head_preview"
+    },
+    {
+      "modality": "review_rating",
+      "measurement_level": "review_record",
+      "available_records": 1000,
+      "denominator_records": 1000,
+      "unavailable_records": 0,
+      "available_percent": 100.0,
+      "unambiguous_available_records": null,
+      "unambiguous_available_percent": null,
+      "operational_definition": "finite numeric rating between 1 and 5 (not boolean)",
+      "scan_scope": "head_preview"
+    },
+    {
+      "modality": "review_images",
+      "measurement_level": "review_record",
+      "available_records": 43,
+      "denominator_records": 1000,
+      "unavailable_records": 957,
+      "available_percent": 4.3,
+      "unambiguous_available_records": null,
+      "unambiguous_available_percent": null,
+      "operational_definition": "at least one image descriptor with a nonblank URL reference",
+      "scan_scope": "head_preview"
+    },
+    {
+      "modality": "review_time",
+      "measurement_level": "review_record",
+      "available_records": 1000,
+      "denominator_records": 1000,
+      "unavailable_records": 0,
+      "available_percent": 100.0,
+      "unambiguous_available_records": null,
+      "unambiguous_available_percent": null,
+      "operational_definition": "timestamp successfully converted using configured epoch unit",
+      "scan_scope": "head_preview"
+    },
+    {
+      "modality": "user_item_interaction",
+      "measurement_level": "review_record",
+      "available_records": 1000,
+      "denominator_records": 1000,
+      "unavailable_records": 0,
+      "available_percent": 100.0,
+      "unambiguous_available_records": null,
+      "unambiguous_available_percent": null,
+      "operational_definition": "both user_id and asin are usable nonblank strings",
+      "scan_scope": "head_preview"
+    },
+    {
+      "modality": "review_text_body",
+      "measurement_level": "review_record",
+      "available_records": 1000,
+      "denominator_records": 1000,
+      "unavailable_records": 0,
+      "available_percent": 100.0,
+      "unambiguous_available_records": null,
+      "unambiguous_available_percent": null,
+      "operational_definition": "nonblank review body only; supplementary diagnostic",
+      "scan_scope": "head_preview"
+    },
+    {
+      "modality": "product_metadata",
+      "measurement_level": "metadata_record",
+      "available_records": 1000,
+      "denominator_records": 1000,
+      "unavailable_records": 0,
+      "available_percent": 100.0,
+      "unambiguous_available_records": null,
+      "unambiguous_available_percent": null,
+      "operational_definition": "at least one nonempty descriptive product field; excludes price/rating aggregates",
+      "scan_scope": "head_preview"
+    },
+    {
+      "modality": "product_images",
+      "measurement_level": "metadata_record",
+      "available_records": 1000,
+      "denominator_records": 1000,
+      "unavailable_records": 0,
+      "available_percent": 100.0,
+      "unambiguous_available_records": null,
+      "unambiguous_available_percent": null,
+      "operational_definition": "at least one product-image descriptor with a nonblank URL reference",
+      "scan_scope": "head_preview"
+    },
+    {
+      "modality": "product_price",
+      "measurement_level": "metadata_record",
+      "available_records": 565,
+      "denominator_records": 1000,
+      "unavailable_records": 435,
+      "available_percent": 56.5,
+      "unambiguous_available_records": null,
+      "unambiguous_available_percent": null,
+      "operational_definition": "finite nonnegative numeric crawl-time product price (not boolean)",
+      "scan_scope": "head_preview"
+    },
+    {
+      "modality": "product_metadata",
+      "measurement_level": "review_record_after_parent_join",
+      "available_records": 22,
+      "denominator_records": 1000,
+      "unavailable_records": 978,
+      "available_percent": 2.2,
+      "unambiguous_available_records": 22,
+      "unambiguous_available_percent": 2.2,
+      "operational_definition": "exact parent_asin match AND at least one nonempty descriptive product field; excludes price/rating aggregates; available means AT LEAST ONE matching metadata row; unique-parent-match coverage excludes parents with repeated metadata rows",
+      "scan_scope": "head_preview"
+    },
+    {
+      "modality": "product_images",
+      "measurement_level": "review_record_after_parent_join",
+      "available_records": 22,
+      "denominator_records": 1000,
+      "unavailable_records": 978,
+      "available_percent": 2.2,
+      "unambiguous_available_records": 22,
+      "unambiguous_available_percent": 2.2,
+      "operational_definition": "exact parent_asin match AND at least one product-image descriptor with a nonblank URL reference; available means AT LEAST ONE matching metadata row; unique-parent-match coverage excludes parents with repeated metadata rows",
+      "scan_scope": "head_preview"
+    },
+    {
+      "modality": "product_price",
+      "measurement_level": "review_record_after_parent_join",
+      "available_records": 19,
+      "denominator_records": 1000,
+      "unavailable_records": 981,
+      "available_percent": 1.9,
+      "unambiguous_available_records": 19,
+      "unambiguous_available_percent": 1.9,
+      "operational_definition": "exact parent_asin match AND finite nonnegative numeric crawl-time product price (not boolean); available means AT LEAST ONE matching metadata row; unique-parent-match coverage excludes parents with repeated metadata rows",
+      "scan_scope": "head_preview"
+    }
+  ],
+  "index_path": "C:\\Users\\User\\Documents\\amazon-reviews-analytics\\data\\derived\\structure\\20261030T064717Z_f038300c\\Appliances\\identifiers.sqlite",
+  "output_path": "C:\\Users\\User\\Documents\\amazon-reviews-analytics\\reports\\phase1\\structure\\20261030T064717Z_f038300c\\Appliances",
+  "source_provenance": {
+    "dataset": "Amazon Reviews 2023",
+    "publisher": "McAuley Lab, UC San Diego",
+    "review_url": "https://datarepo.eng.ucsd.edu/mcauley_group/data/amazon_2023/raw/review_categories/Appliances.jsonl.gz",
+    "metadata_url": "https://datarepo.eng.ucsd.edu/mcauley_group/data/amazon_2023/raw/meta_categories/meta_Appliances.jsonl.gz"
+  }
+}

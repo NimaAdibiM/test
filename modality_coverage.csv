@@ -1,0 +1,13 @@
+﻿modality,measurement_level,available_records,denominator_records,unavailable_records,available_percent,operational_definition,scan_scope,unambiguous_available_records,unambiguous_available_percent
+review_text,review_record,1000,1000,0,100.0,nonblank review title OR body,head_preview,,
+review_rating,review_record,1000,1000,0,100.0,finite numeric rating between 1 and 5 (not boolean),head_preview,,
+review_images,review_record,43,1000,957,4.3,at least one image descriptor with a nonblank URL reference,head_preview,,
+review_time,review_record,1000,1000,0,100.0,timestamp successfully converted using configured epoch unit,head_preview,,
+user_item_interaction,review_record,1000,1000,0,100.0,both user_id and asin are usable nonblank strings,head_preview,,
+review_text_body,review_record,1000,1000,0,100.0,nonblank review body only; supplementary diagnostic,head_preview,,
+product_metadata,metadata_record,1000,1000,0,100.0,at least one nonempty descriptive product field; excludes price/rating aggregates,head_preview,,
+product_images,metadata_record,1000,1000,0,100.0,at least one product-image descriptor with a nonblank URL reference,head_preview,,
+product_price,metadata_record,565,1000,435,56.5,finite nonnegative numeric crawl-time product price (not boolean),head_preview,,
+product_metadata,review_record_after_parent_join,22,1000,978,2.2,exact parent_asin match AND at least one nonempty descriptive product field; excludes price/rating aggregates; available means AT LEAST ONE matching metadata row; unique-parent-match coverage excludes parents with repeated metadata rows,head_preview,22,2.2
+product_images,review_record_after_parent_join,22,1000,978,2.2,exact parent_asin match AND at least one product-image descriptor with a nonblank URL reference; available means AT LEAST ONE matching metadata row; unique-parent-match coverage excludes parents with repeated metadata rows,head_preview,22,2.2
+product_price,review_record_after_parent_join,19,1000,981,1.9,exact parent_asin match AND finite nonnegative numeric crawl-time product price (not boolean); available means AT LEAST ONE matching metadata row; unique-parent-match coverage excludes parents with repeated metadata rows,head_preview,19,1.9

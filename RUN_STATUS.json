@@ -1,0 +1,13 @@
+{
+  "status": "completed",
+  "run_id": "20261030T064717Z_f038300c",
+  "scope": "head_preview",
+  "started_utc": "2026-10-30T06:47:17.818487+00:00",
+  "audit_as_of_utc": "2026-10-30T06:47:17.815615+00:00",
+  "categories": [
+    "Appliances"
+  ],
+  "completed_utc": "2026-10-30T06:47:18.288968+00:00",
+  "data_issues_detected": false,
+  "data_issues_by_file": {}
+}

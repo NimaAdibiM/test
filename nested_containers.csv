@@ -1,0 +1,8 @@
+﻿file_role,field,container_type,container_rows,empty_rows,total_items_or_keys,min_size,max_size,mean_size
+reviews,images,array,1000,957,91,0,10,0.091
+metadata,categories,array,1000,34,3346,0,5,3.346
+metadata,description,array,1000,327,2019,0,62,2.019
+metadata,details,object,1000,0,11062,1,31,11.062
+metadata,features,array,1000,157,3712,0,11,3.712
+metadata,images,array,1000,0,4243,1,12,4.243
+metadata,videos,array,1000,472,3268,0,10,3.268

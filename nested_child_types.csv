@@ -1,0 +1,237 @@
+﻿file_role,field,location,child_key,json_type,occurrences
+reviews,images,array_object,attachment_type,string,91
+reviews,images,array_object,large_image_url,string,91
+reviews,images,array_object,medium_image_url,string,91
+reviews,images,array_object,small_image_url,string,91
+metadata,details,object,Access Location,string,35
+metadata,details,object,Actuator Type,string,1
+metadata,details,object,Age Range (Description),string,8
+metadata,details,object,Air Flow Capacity,string,11
+metadata,details,object,Airflow Displacement,string,10
+metadata,details,object,Alarm,string,1
+metadata,details,object,Amperage Capacity,string,1
+metadata,details,object,Annual Energy Consumption,string,2
+metadata,details,object,Are Batteries Included,string,1
+metadata,details,object,Assembled Diameter,string,1
+metadata,details,object,Assembly Required,string,1
+metadata,details,object,Assembly required,string,9
+metadata,details,object,Backlight,string,1
+metadata,details,object,Backspace,string,1
+metadata,details,object,Base Type,string,1
+metadata,details,object,Batteries,string,5
+metadata,details,object,Batteries Included?,string,455
+metadata,details,object,Batteries Required?,string,563
+metadata,details,object,Batteries required,string,40
+metadata,details,object,Battery Cell Type,string,1
+metadata,details,object,Bearing Number,string,2
+metadata,details,object,Best Sellers Rank,object,675
+metadata,details,object,Blade Material,string,1
+metadata,details,object,Brand,string,454
+metadata,details,object,Brand Name,string,193
+metadata,details,object,Bulb Base,string,1
+metadata,details,object,Bulb Shape Size,string,1
+metadata,details,object,Burner type,string,9
+metadata,details,object,Capacity,string,95
+metadata,details,object,Capacity Name,string,5
+metadata,details,object,Capacity Total,string,1
+metadata,details,object,Care instructions,string,1
+metadata,details,object,Center To Center Spacing,string,1
+metadata,details,object,Certification,string,40
+metadata,details,object,Closure Type,string,2
+metadata,details,object,Coffee Maker Type,string,1
+metadata,details,object,Color,string,307
+metadata,details,object,Color Name,string,1
+metadata,details,object,Color Temperature,string,1
+metadata,details,object,Compatible Device,string,13
+metadata,details,object,Compatible Devices,string,51
+metadata,details,object,Compatible Lubricant,string,2
+metadata,details,object,Configuration,string,19
+metadata,details,object,Connectivity Technology,string,6
+metadata,details,object,Connector Gender,string,2
+metadata,details,object,Connector Type,string,2
+metadata,details,object,Contains Liquid Contents,string,1
+metadata,details,object,Control Console,string,29
+metadata,details,object,Control Method,string,4
+metadata,details,object,Control Type,string,10
+metadata,details,object,Controller Type,string,5
+metadata,details,object,Controls Type,string,8
+metadata,details,object,Cooling Power,string,3
+metadata,details,object,Cooling Vents,string,1
+metadata,details,object,Cord Length,string,1
+metadata,details,object,Country of Origin,string,98
+metadata,details,object,Cover Included,string,1
+metadata,details,object,Current Rating,string,1
+metadata,details,object,Cutting Diameter,string,1
+metadata,details,object,Cycle Options,string,3
+metadata,details,object,Date First Available,string,944
+metadata,details,object,Defrost,string,8
+metadata,details,object,Defrost System,string,4
+metadata,details,object,Department,string,9
+metadata,details,object,Diameter,string,1
+metadata,details,object,Display Type,string,5
+metadata,details,object,Domestic Shipping,string,23
+metadata,details,object,Door Hinges,string,11
+metadata,details,object,Door Material Type,string,8
+metadata,details,object,Door Orientation,string,1
+metadata,details,object,Drawer Type,string,5
+metadata,details,object,Duration,string,35
+metadata,details,object,Efficiency,string,14
+metadata,details,object,Energy Star,string,1
+metadata,details,object,Exterior,string,1
+metadata,details,object,Exterior Finish,string,7
+metadata,details,object,External Testing Certification,string,50
+metadata,details,object,Fabric Type,string,1
+metadata,details,object,Filter Type,string,1
+metadata,details,object,Finish,string,35
+metadata,details,object,Finish Type,string,83
+metadata,details,object,Finish types,string,6
+metadata,details,object,Fit Type,string,2
+metadata,details,object,Floor Area,string,1
+metadata,details,object,Flow Rate,string,1
+metadata,details,object,Form Factor,string,56
+metadata,details,object,Freezer Capacity,string,4
+metadata,details,object,Fuel Type,string,12
+metadata,details,object,Fuel type,string,24
+metadata,details,object,Grip Material,string,1
+metadata,details,object,Handle Material,string,19
+metadata,details,object,Handle Type,string,17
+metadata,details,object,Handle/Lever Placement,string,2
+metadata,details,object,Heater Surface Material,string,6
+metadata,details,object,Heating Elements,string,10
+metadata,details,object,Heating Method,string,2
+metadata,details,object,Horsepower,string,3
+metadata,details,object,Hose Length,string,1
+metadata,details,object,Human Interface Input,string,16
+metadata,details,object,Ice storage,string,1
+metadata,details,object,Ignition System Type,string,11
+metadata,details,object,Import,string,6
+metadata,details,object,Incandescent Equivalent Wattage,string,1
+metadata,details,object,Included Components,string,162
+metadata,details,object,Input Current,string,2
+metadata,details,object,Installation Method,string,10
+metadata,details,object,Installation Type,string,77
+metadata,details,object,International Protection Rating,string,1
+metadata,details,object,International Shipping,string,23
+metadata,details,object,Is Discontinued By Manufacturer,string,390
+metadata,details,object,Is Dishwasher Safe,string,2
+metadata,details,object,Is Microwaveable,string,2
+metadata,details,object,Is Oven Safe,string,1
+metadata,details,object,Item Depth,string,2
+metadata,details,object,Item Dimensions  LxWxH,string,1
+metadata,details,object,Item Dimensions LxWxH,string,48
+metadata,details,object,Item Form,string,1
+metadata,details,object,Item Length,string,3
+metadata,details,object,Item Package Dimensions L x W x H,string,2
+metadata,details,object,Item Package Quantity,string,308
+metadata,details,object,Item Weight,string,812
+metadata,details,object,Item model number,string,644
+metadata,details,object,Light Color,string,1
+metadata,details,object,Light Type,string,3
+metadata,details,object,Lighting,string,5
+metadata,details,object,MERV Rating,string,1
+metadata,details,object,Manufacturer,string,695
+metadata,details,object,Manufacturer Part Number,string,6
+metadata,details,object,Manufacturer Warranty,string,9
+metadata,details,object,Material,string,265
+metadata,details,object,Material Feature,string,1
+metadata,details,object,Material Type,string,81
+metadata,details,object,Max Number of Supported Devices,string,1
+metadata,details,object,Max Spin Speed,string,10
+metadata,details,object,Maximum Power,string,1
+metadata,details,object,Maximum Pressure,string,3
+metadata,details,object,Maximum Rotational Speed,string,5
+metadata,details,object,Measurement Accuracy,string,1
+metadata,details,object,Measurement System,string,3
+metadata,details,object,Metal Type,string,3
+metadata,details,object,Model,string,2
+metadata,details,object,Model Info,string,111
+metadata,details,object,Model Name,string,43
+metadata,details,object,Mounting Type,string,21
+metadata,details,object,National Stock Number,string,5
+metadata,details,object,Noise,string,22
+metadata,details,object,Noise Level,string,2
+metadata,details,object,Number Of Pieces,string,27
+metadata,details,object,Number of Batteries,string,1
+metadata,details,object,Number of Doors,string,18
+metadata,details,object,Number of Handles,string,1
+metadata,details,object,Number of Items,string,24
+metadata,details,object,Number of Pieces,string,61
+metadata,details,object,Number of Positions,string,1
+metadata,details,object,Number of Programs,string,1
+metadata,details,object,Number of Sets,string,2
+metadata,details,object,Number of Speeds,string,2
+metadata,details,object,Number of pieces,string,8
+metadata,details,object,OEM Part Number,string,1
+metadata,details,object,Operating Voltage,string,1
+metadata,details,object,Operation Mode,string,7
+metadata,details,object,Option Cycles,string,5
+metadata,details,object,Other display features,string,1
+metadata,details,object,Outer Material,string,2
+metadata,details,object,Outlet Connection Type,string,1
+metadata,details,object,Outside Diameter,string,1
+metadata,details,object,Oven Cooking Mode,string,1
+metadata,details,object,Package Dimensions,string,365
+metadata,details,object,Package Type,string,6
+metadata,details,object,Package Weight,string,2
+metadata,details,object,Part Number,string,682
+metadata,details,object,Pattern,string,32
+metadata,details,object,Plug Format,string,1
+metadata,details,object,Position,string,1
+metadata,details,object,Power Source,string,39
+metadata,details,object,Pre-printed,string,1
+metadata,details,object,Product Benefits,string,11
+metadata,details,object,Product Care Instructions,string,5
+metadata,details,object,Product Dimensions,string,501
+metadata,details,object,Product Grade,string,1
+metadata,details,object,Recommended Uses For Product,string,5
+metadata,details,object,Refrigerant,string,18
+metadata,details,object,Refrigerator Fresh Food Capacity,string,2
+metadata,details,object,Reusability,string,13
+metadata,details,object,Room Type,string,12
+metadata,details,object,Runtime,string,1
+metadata,details,object,Scent,string,2
+metadata,details,object,Seasonal Energy Efficiency Ratio (SEER),string,2
+metadata,details,object,Shape,string,94
+metadata,details,object,Shelf Type,string,15
+metadata,details,object,Shelves,string,8
+metadata,details,object,Size,string,86
+metadata,details,object,Sound Level,string,4
+metadata,details,object,Special Feature,string,87
+metadata,details,object,Special Features,string,88
+metadata,details,object,Specific instructions for use,string,1
+metadata,details,object,Specification Met,string,2
+metadata,details,object,Specifications,string,2
+metadata,details,object,Speed,string,2
+metadata,details,object,Sport,string,1
+metadata,details,object,Standard Cycles,string,25
+metadata,details,object,Style,string,68
+metadata,details,object,Suggested Users,string,1
+metadata,details,object,Surface Recommendation,string,2
+metadata,details,object,Switch Type,string,1
+metadata,details,object,Theme,string,3
+metadata,details,object,Thickness,string,1
+metadata,details,object,Thread Size,string,1
+metadata,details,object,Thread Type,string,1
+metadata,details,object,Top Style,string,1
+metadata,details,object,Type of Bulb,string,3
+metadata,details,object,UPC,string,2
+metadata,details,object,Unit Count,string,42
+metadata,details,object,Upper Temperature Rating,string,5
+metadata,details,object,Usage,string,15
+metadata,details,object,Vehicle Service Type,string,4
+metadata,details,object,Voltage,string,100
+metadata,details,object,Warranty Description,string,40
+metadata,details,object,Water Consumption,string,1
+metadata,details,object,Wattage,string,40
+metadata,details,object,Wheel Backspacing,string,1
+metadata,details,object,Wheel Size,string,1
+metadata,details,object,Wheel Width,string,1
+metadata,details,object,With Lid,string,5
+metadata,images,array_object,hi_res,null,431
+metadata,images,array_object,hi_res,string,3812
+metadata,images,array_object,large,string,4243
+metadata,images,array_object,thumb,string,4243
+metadata,images,array_object,variant,string,4243
+metadata,videos,array_object,title,string,3268
+metadata,videos,array_object,url,string,3268
+metadata,videos,array_object,user_id,string,3268

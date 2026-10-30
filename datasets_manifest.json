@@ -1,0 +1,17 @@
+{
+  "run_id": "20261030T064717Z_f038300c",
+  "scope": "head_preview",
+  "categories": [
+    "Appliances"
+  ],
+  "summary_paths": {
+    "Appliances": "C:\\Users\\User\\Documents\\amazon-reviews-analytics\\reports\\phase1\\structure\\20261030T064717Z_f038300c\\Appliances\\summary.json"
+  },
+  "input_paths": {
+    "Appliances": {
+      "reviews": "C:\\Users\\User\\Documents\\amazon-reviews-analytics\\data\\raw\\Appliances.jsonl.gz",
+      "metadata": "C:\\Users\\User\\Documents\\amazon-reviews-analytics\\data\\raw\\meta_Appliances.jsonl.gz"
+    }
+  },
+  "cross_category_comparison_status": "not_applicable_single_category"
+}

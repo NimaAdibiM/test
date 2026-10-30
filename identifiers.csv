@@ -1,0 +1,5 @@
+﻿file_role,source_field,analytical_role,meaning,index_table,distinct_indexable_values,indexed_row_occurrences,values_occurring_more_than_once,repeated_occurrences_after_first,object_rows_denominator,rows_without_indexable_id,absent_key_rows,explicit_null_rows,wrong_type_rows,blank_string_rows,invalid_utf8_rows,indexed_with_surrounding_whitespace_rows,indexable_percent_of_object_rows
+reviews,user_id,identifier,Reviewer identifier; not a real-world identity,review_users,625,1000,187,375,1000,0,0,0,0,0,0,0,100.0
+reviews,asin,identifier,Identifier of the reviewed product variant,review_asins,870,1000,90,130,1000,0,0,0,0,0,0,0,100.0
+reviews,parent_asin,join_key,Product-parent ID used to join to metadata,review_products,829,1000,109,171,1000,0,0,0,0,0,0,0,100.0
+metadata,parent_asin,candidate_primary_key,Parent product ID; uniqueness checked separately,metadata_products,1000,1000,0,0,1000,0,0,0,0,0,0,0,100.0

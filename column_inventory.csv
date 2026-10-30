@@ -1,0 +1,25 @@
+﻿file_role,field,documented_in_reference,observed_in_scanned_scope,present_rows,absent_rows,explicit_null_rows,blank_string_rows,empty_array_rows,empty_object_rows,nonempty_value_rows,absent_or_null_percent,present_percent_of_object_records,logical_role,meaning,expected_nonnull_raw_types,observed_raw_type_counts,reference_type_deviation_nonnull_rows
+reviews,asin,True,True,1000,0,0,0,0,0,1000,0.0,100.0,identifier,Identifier of the reviewed product variant,string,"{""string"": 1000}",0
+reviews,helpful_vote,True,True,1000,0,0,0,0,0,1000,0.0,100.0,count,Cumulative helpful-vote count; event-time availability unverified,integer,"{""integer"": 1000}",0
+reviews,images,True,True,1000,0,0,0,957,0,43,0.0,100.0,nested,Image descriptors provided with the review,array,"{""array"": 1000}",0
+reviews,parent_asin,True,True,1000,0,0,0,0,0,1000,0.0,100.0,join_key,Product-parent ID used to join to metadata,string,"{""string"": 1000}",0
+reviews,rating,True,True,1000,0,0,0,0,0,1000,0.0,100.0,ordinal_rating,Star rating attached to a review,integer|number,"{""number"": 1000}",0
+reviews,text,True,True,1000,0,0,0,0,0,1000,0.0,100.0,text,Full text of a user's review,string,"{""string"": 1000}",0
+reviews,timestamp,True,True,1000,0,0,0,0,0,1000,0.0,100.0,temporal,Review timestamp in Unix epoch units; confirm units separately,integer,"{""integer"": 1000}",0
+reviews,title,True,True,1000,0,0,0,0,0,1000,0.0,100.0,text,Headline of a user's review,string,"{""string"": 1000}",0
+reviews,user_id,True,True,1000,0,0,0,0,0,1000,0.0,100.0,identifier,Reviewer identifier; not a real-world identity,string,"{""string"": 1000}",0
+reviews,verified_purchase,True,True,1000,0,0,0,0,0,1000,0.0,100.0,binary,Whether the purchase is marked verified,boolean,"{""boolean"": 1000}",0
+metadata,average_rating,True,True,1000,0,0,0,0,0,1000,0.0,100.0,numeric_aggregate,Crawl-time product mean rating; not historical,integer|number,"{""number"": 1000}",0
+metadata,bought_together,True,True,1000,0,1000,0,0,0,0,100.0,100.0,nested,"Website-recommended product bundles, if present",array,"{""null"": 1000}",0
+metadata,categories,True,True,1000,0,0,0,34,0,966,0.0,100.0,nested,Product category hierarchy,array,"{""array"": 1000}",0
+metadata,description,True,True,1000,0,0,0,327,0,673,0.0,100.0,nested,Product description fragments,array,"{""array"": 1000}",0
+metadata,details,True,True,1000,0,0,0,0,0,1000,0.0,100.0,nested,Variable product attributes,object,"{""object"": 1000}",0
+metadata,features,True,True,1000,0,0,0,157,0,843,0.0,100.0,nested,Bullet-point product features,array,"{""array"": 1000}",0
+metadata,images,True,True,1000,0,0,0,0,0,1000,0.0,100.0,nested,"Product image descriptors, NOT user review images",array,"{""array"": 1000}",0
+metadata,main_category,True,True,1000,0,4,0,0,0,996,0.4,100.0,categorical,"Product category shown in metadata, not the filename category",string,"{""null"": 4, ""string"": 996}",0
+metadata,parent_asin,True,True,1000,0,0,0,0,0,1000,0.0,100.0,candidate_primary_key,Parent product ID; uniqueness checked separately,string,"{""string"": 1000}",0
+metadata,price,True,True,1000,0,435,0,0,0,565,43.5,100.0,numeric_snapshot,"Price in USD at crawl time, not historical price",integer|number,"{""null"": 435, ""number"": 565}",0
+metadata,rating_number,True,True,1000,0,0,0,0,0,1000,0.0,100.0,count_aggregate,Crawl-time product rating count; not historical,integer,"{""integer"": 1000}",0
+metadata,store,True,True,1000,0,11,0,0,0,989,1.1,100.0,categorical,Store name or label,string,"{""null"": 11, ""string"": 989}",0
+metadata,title,True,True,1000,0,0,1,0,0,999,0.0,100.0,text,"Product title, NOT a review headline",string,"{""string"": 1000}",0
+metadata,videos,True,True,1000,0,0,0,472,0,528,0.0,100.0,nested,Product video descriptors,array,"{""array"": 1000}",0
