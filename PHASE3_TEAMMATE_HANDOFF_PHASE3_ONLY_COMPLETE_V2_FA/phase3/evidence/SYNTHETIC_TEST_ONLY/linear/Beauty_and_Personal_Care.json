@@ -1,0 +1,171 @@
+{
+  "scope": "SYNTHETIC_TEST_ONLY",
+  "trials": [
+    {
+      "best_epoch": 12,
+      "validation_mae": 0.5424201938632245,
+      "history": [
+        {
+          "epoch": 1,
+          "train_raw_mae": 0.45019741816707304,
+          "validation_clipped_mae": 0.5918193205460885
+        },
+        {
+          "epoch": 2,
+          "train_raw_mae": 0.44538470115630735,
+          "validation_clipped_mae": 0.5857069899265878
+        },
+        {
+          "epoch": 3,
+          "train_raw_mae": 0.4410920055887776,
+          "validation_clipped_mae": 0.5803427989949846
+        },
+        {
+          "epoch": 4,
+          "train_raw_mae": 0.43715443551626176,
+          "validation_clipped_mae": 0.5754195942513992
+        },
+        {
+          "epoch": 5,
+          "train_raw_mae": 0.43343256112690615,
+          "validation_clipped_mae": 0.5707001631436661
+        },
+        {
+          "epoch": 6,
+          "train_raw_mae": 0.4298968912161386,
+          "validation_clipped_mae": 0.5662445354877966
+        },
+        {
+          "epoch": 7,
+          "train_raw_mae": 0.42650329659883746,
+          "validation_clipped_mae": 0.5619426917597696
+        },
+        {
+          "epoch": 8,
+          "train_raw_mae": 0.4232360146283399,
+          "validation_clipped_mae": 0.5578026582555831
+        },
+        {
+          "epoch": 9,
+          "train_raw_mae": 0.4200609667684007,
+          "validation_clipped_mae": 0.553790275617748
+        },
+        {
+          "epoch": 10,
+          "train_raw_mae": 0.41697981850584714,
+          "validation_clipped_mae": 0.549904564433895
+        },
+        {
+          "epoch": 11,
+          "train_raw_mae": 0.41396819408148705,
+          "validation_clipped_mae": 0.5461046654523765
+        },
+        {
+          "epoch": 12,
+          "train_raw_mae": 0.41103245772358693,
+          "validation_clipped_mae": 0.5424201938632245
+        }
+      ],
+      "seed": 42,
+      "candidate": {
+        "alpha": 0.0,
+        "eta0": 0.001
+      },
+      "stop": "epoch_cap",
+      "cap": 12,
+      "patience": 10,
+      "min_delta": 0.0001,
+      "fit_rows": 14
+    },
+    {
+      "best_epoch": 12,
+      "validation_mae": 0.5565494194403197,
+      "history": [
+        {
+          "epoch": 1,
+          "train_raw_mae": 0.45190131621529034,
+          "validation_clipped_mae": 0.5938260733611916
+        },
+        {
+          "epoch": 2,
+          "train_raw_mae": 0.448269303725993,
+          "validation_clipped_mae": 0.5892133737696179
+        },
+        {
+          "epoch": 3,
+          "train_raw_mae": 0.44502976824791635,
+          "validation_clipped_mae": 0.5851652668701773
+        },
+        {
+          "epoch": 4,
+          "train_raw_mae": 0.44205824254650217,
+          "validation_clipped_mae": 0.5814499941243679
+        },
+        {
+          "epoch": 5,
+          "train_raw_mae": 0.439249500665671,
+          "validation_clipped_mae": 0.5778886898139305
+        },
+        {
+          "epoch": 6,
+          "train_raw_mae": 0.4365812881393917,
+          "validation_clipped_mae": 0.5745264436866254
+        },
+        {
+          "epoch": 7,
+          "train_raw_mae": 0.43402030339492004,
+          "validation_clipped_mae": 0.5712803684236326
+        },
+        {
+          "epoch": 8,
+          "train_raw_mae": 0.4315546460929256,
+          "validation_clipped_mae": 0.5681564370987524
+        },
+        {
+          "epoch": 9,
+          "train_raw_mae": 0.4291585880183142,
+          "validation_clipped_mae": 0.5651288258426136
+        },
+        {
+          "epoch": 10,
+          "train_raw_mae": 0.42683340083867805,
+          "validation_clipped_mae": 0.5621968109684601
+        },
+        {
+          "epoch": 11,
+          "train_raw_mae": 0.42456068691605386,
+          "validation_clipped_mae": 0.5593295957402752
+        },
+        {
+          "epoch": 12,
+          "train_raw_mae": 0.4223452447302902,
+          "validation_clipped_mae": 0.5565494194403197
+        }
+      ],
+      "seed": 42,
+      "candidate": {
+        "alpha": 0.044028743466692735,
+        "eta0": 0.000754669641079693
+      },
+      "stop": "epoch_cap",
+      "cap": 12,
+      "patience": 10,
+      "min_delta": 0.0001,
+      "fit_rows": 14
+    }
+  ],
+  "winner": 0,
+  "coef": [
+    0.001189326866545038,
+    -0.004126445196834848,
+    -0.004924743020639366
+  ],
+  "intercept": [
+    0.05289109079947878
+  ],
+  "columns": [
+    "early_low_star_share",
+    "rating_mean",
+    "rating_sd"
+  ]
+}

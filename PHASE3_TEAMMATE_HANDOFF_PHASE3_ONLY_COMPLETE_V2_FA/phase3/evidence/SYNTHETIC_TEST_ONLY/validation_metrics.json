@@ -1,0 +1,297 @@
+{
+  "scope": "SYNTHETIC_TEST_ONLY",
+  "seed": 42,
+  "metrics": {
+    "B0": {
+      "raw_prediction": {
+        "by_category": {
+          "All_Beauty": {
+            "n": 3,
+            "mae": 0.08333333333333336,
+            "rmse": 0.09574271077563383,
+            "signed_error": -0.050000000000000024,
+            "r2": -0.3750000000000002,
+            "r2_reason": null
+          },
+          "Appliances": {
+            "n": 3,
+            "mae": 0.15000000000000002,
+            "rmse": 0.17078251276599332,
+            "signed_error": -0.15000000000000002,
+            "r2": -3.3750000000000027,
+            "r2_reason": null
+          },
+          "Beauty_and_Personal_Care": {
+            "n": 3,
+            "mae": 0.19999999999999996,
+            "rmse": 0.2160246899469286,
+            "signed_error": -0.19999999999999996,
+            "r2": -6.0,
+            "r2_reason": null
+          },
+          "Electronics": {
+            "n": 3,
+            "mae": 0.25,
+            "rmse": 0.26299556396765833,
+            "signed_error": -0.25,
+            "r2": -9.374999999999993,
+            "r2_reason": null
+          }
+        },
+        "pooled": {
+          "n": 12,
+          "mae": 0.1708333333333333,
+          "rmse": 0.1963203164898291,
+          "signed_error": -0.1625,
+          "r2": -1.0108695652173911,
+          "r2_reason": null
+        },
+        "macro_mae": 0.17083333333333334,
+        "missing_categories": [],
+        "micro_mae": 0.1708333333333333
+      },
+      "clipped_prediction": {
+        "by_category": {
+          "All_Beauty": {
+            "n": 3,
+            "mae": 0.08333333333333336,
+            "rmse": 0.09574271077563383,
+            "signed_error": -0.050000000000000024,
+            "r2": -0.3750000000000002,
+            "r2_reason": null
+          },
+          "Appliances": {
+            "n": 3,
+            "mae": 0.15000000000000002,
+            "rmse": 0.17078251276599332,
+            "signed_error": -0.15000000000000002,
+            "r2": -3.3750000000000027,
+            "r2_reason": null
+          },
+          "Beauty_and_Personal_Care": {
+            "n": 3,
+            "mae": 0.19999999999999996,
+            "rmse": 0.2160246899469286,
+            "signed_error": -0.19999999999999996,
+            "r2": -6.0,
+            "r2_reason": null
+          },
+          "Electronics": {
+            "n": 3,
+            "mae": 0.25,
+            "rmse": 0.26299556396765833,
+            "signed_error": -0.25,
+            "r2": -9.374999999999993,
+            "r2_reason": null
+          }
+        },
+        "pooled": {
+          "n": 12,
+          "mae": 0.1708333333333333,
+          "rmse": 0.1963203164898291,
+          "signed_error": -0.1625,
+          "r2": -1.0108695652173911,
+          "r2_reason": null
+        },
+        "macro_mae": 0.17083333333333334,
+        "missing_categories": [],
+        "micro_mae": 0.1708333333333333
+      },
+      "outside_fraction": 0.0
+    },
+    "B1": {
+      "raw_prediction": {
+        "by_category": {
+          "All_Beauty": {
+            "n": 3,
+            "mae": 0.3333333333333333,
+            "rmse": 0.37416573867739417,
+            "signed_error": -0.06666666666666665,
+            "r2": -19.999999999999996,
+            "r2_reason": null
+          },
+          "Appliances": {
+            "n": 3,
+            "mae": 0.3,
+            "rmse": 0.33166247903553997,
+            "signed_error": -0.033333333333333305,
+            "r2": -15.50000000000001,
+            "r2_reason": null
+          },
+          "Beauty_and_Personal_Care": {
+            "n": 3,
+            "mae": 0.3333333333333333,
+            "rmse": 0.3741657386773941,
+            "signed_error": -0.2666666666666666,
+            "r2": -20.00000000000001,
+            "r2_reason": null
+          },
+          "Electronics": {
+            "n": 3,
+            "mae": 0.5,
+            "rmse": 0.5066228051190221,
+            "signed_error": -0.5,
+            "r2": -37.49999999999997,
+            "r2_reason": null
+          }
+        },
+        "pooled": {
+          "n": 12,
+          "mae": 0.3666666666666667,
+          "rmse": 0.40207793606049397,
+          "signed_error": -0.21666666666666665,
+          "r2": -7.434782608695654,
+          "r2_reason": null
+        },
+        "macro_mae": 0.36666666666666664,
+        "missing_categories": [],
+        "micro_mae": 0.3666666666666667
+      },
+      "clipped_prediction": {
+        "by_category": {
+          "All_Beauty": {
+            "n": 3,
+            "mae": 0.3333333333333333,
+            "rmse": 0.37416573867739417,
+            "signed_error": -0.06666666666666665,
+            "r2": -19.999999999999996,
+            "r2_reason": null
+          },
+          "Appliances": {
+            "n": 3,
+            "mae": 0.3,
+            "rmse": 0.33166247903553997,
+            "signed_error": -0.033333333333333305,
+            "r2": -15.50000000000001,
+            "r2_reason": null
+          },
+          "Beauty_and_Personal_Care": {
+            "n": 3,
+            "mae": 0.3333333333333333,
+            "rmse": 0.3741657386773941,
+            "signed_error": -0.2666666666666666,
+            "r2": -20.00000000000001,
+            "r2_reason": null
+          },
+          "Electronics": {
+            "n": 3,
+            "mae": 0.5,
+            "rmse": 0.5066228051190221,
+            "signed_error": -0.5,
+            "r2": -37.49999999999997,
+            "r2_reason": null
+          }
+        },
+        "pooled": {
+          "n": 12,
+          "mae": 0.3666666666666667,
+          "rmse": 0.40207793606049397,
+          "signed_error": -0.21666666666666665,
+          "r2": -7.434782608695654,
+          "r2_reason": null
+        },
+        "macro_mae": 0.36666666666666664,
+        "missing_categories": [],
+        "micro_mae": 0.3666666666666667
+      },
+      "outside_fraction": 0.0
+    },
+    "B2": {
+      "raw_prediction": {
+        "by_category": {
+          "All_Beauty": {
+            "n": 3,
+            "mae": 0.35056141062473584,
+            "rmse": 0.3606102811890697,
+            "signed_error": -0.35056141062473584,
+            "r2": -18.50596623488898,
+            "r2_reason": null
+          },
+          "Appliances": {
+            "n": 3,
+            "mae": 0.4383644503429114,
+            "rmse": 0.4461015607777158,
+            "signed_error": -0.4383644503429114,
+            "r2": -28.850990379247126,
+            "r2_reason": null
+          },
+          "Beauty_and_Personal_Care": {
+            "n": 3,
+            "mae": 0.5424201938632245,
+            "rmse": 0.5471796256696165,
+            "signed_error": -0.5424201938632245,
+            "r2": -43.91083141219128,
+            "r2_reason": null
+          },
+          "Electronics": {
+            "n": 3,
+            "mae": 0.6325863019952909,
+            "rmse": 0.6373500522789189,
+            "signed_error": -0.6325863019952909,
+            "r2": -59.932263370991066,
+            "r2_reason": null
+          }
+        },
+        "pooled": {
+          "n": 12,
+          "mae": 0.49098308920654055,
+          "rmse": 0.5085929141551857,
+          "signed_error": -0.49098308920654055,
+          "r2": -12.495656643245084,
+          "r2_reason": null
+        },
+        "macro_mae": 0.49098308920654066,
+        "missing_categories": [],
+        "micro_mae": 0.49098308920654055
+      },
+      "clipped_prediction": {
+        "by_category": {
+          "All_Beauty": {
+            "n": 3,
+            "mae": 0.35056141062473584,
+            "rmse": 0.3606102811890697,
+            "signed_error": -0.35056141062473584,
+            "r2": -18.50596623488898,
+            "r2_reason": null
+          },
+          "Appliances": {
+            "n": 3,
+            "mae": 0.4383644503429114,
+            "rmse": 0.4461015607777158,
+            "signed_error": -0.4383644503429114,
+            "r2": -28.850990379247126,
+            "r2_reason": null
+          },
+          "Beauty_and_Personal_Care": {
+            "n": 3,
+            "mae": 0.5424201938632245,
+            "rmse": 0.5471796256696165,
+            "signed_error": -0.5424201938632245,
+            "r2": -43.91083141219128,
+            "r2_reason": null
+          },
+          "Electronics": {
+            "n": 3,
+            "mae": 0.6325863019952909,
+            "rmse": 0.6373500522789189,
+            "signed_error": -0.6325863019952909,
+            "r2": -59.932263370991066,
+            "r2_reason": null
+          }
+        },
+        "pooled": {
+          "n": 12,
+          "mae": 0.49098308920654055,
+          "rmse": 0.5085929141551857,
+          "signed_error": -0.49098308920654055,
+          "r2": -12.495656643245084,
+          "r2_reason": null
+        },
+        "macro_mae": 0.49098308920654066,
+        "missing_categories": [],
+        "micro_mae": 0.49098308920654055
+      },
+      "outside_fraction": 0.0
+    }
+  }
+}

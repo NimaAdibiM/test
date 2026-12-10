@@ -1,0 +1,41 @@
+test_a02_full_set_difference_by_key (test_data.DataTest.test_a02_full_set_difference_by_key) ... ok
+test_bad_keys_clocks_and_targets (test_data.DataTest.test_bad_keys_clocks_and_targets) ... ok
+test_e5_alignment_fusion_and_rejection (test_data.DataTest.test_e5_alignment_fusion_and_rejection) ... ok
+test_exposure_review_binds_positive_overlap_and_inputs (test_data.DataTest.test_exposure_review_binds_positive_overlap_and_inputs) ... ok
+test_feature_mismatch_not_accepted_as_raw (test_data.DataTest.test_feature_mismatch_not_accepted_as_raw) ... ok
+test_full_manifest_and_head_only (test_data.DataTest.test_full_manifest_and_head_only) ... ok
+test_hash_failure_and_missing_files (test_data.DataTest.test_hash_failure_and_missing_files) ... ok
+test_heldout_and_other_category_perturbation (test_data.DataTest.test_heldout_and_other_category_perturbation) ... ok
+test_history_and_global_overlap (test_data.DataTest.test_history_and_global_overlap) ... ok
+test_join_permutations_and_forbidden_features (test_data.DataTest.test_join_permutations_and_forbidden_features) ... ok
+test_legacy_reconstruction_and_cleaning (test_data.DataTest.test_legacy_reconstruction_and_cleaning) ... ok
+test_split_binding_and_separate_labels (test_data.DataTest.test_split_binding_and_separate_labels) ... ok
+test_train_stats_masks_hgb_and_unseen_missing (test_data.DataTest.test_train_stats_masks_hgb_and_unseen_missing) ... ok
+test_windows_style_invocation_and_failure_exit (test_data.DataTest.test_windows_style_invocation_and_failure_exit) ... BLOCKED: Preflight blocked: Full-source receipt required
+BLOCKED: Preflight blocked: Full-source receipt required
+ok
+test_wrong_assignments_cannot_reuse_scaler (test_data.DataTest.test_wrong_assignments_cannot_reuse_scaler) ... ok
+test_missing_coverage_and_formal_runner_block (test_gates.DeliveryTest.test_missing_coverage_and_formal_runner_block) ... BLOCKED: Preflight blocked: Full-source receipt required
+ok
+test_receipt_of_supplied_handoff (test_gates.DeliveryTest.test_receipt_of_supplied_handoff) ... ok
+test_micro_macro_rmse_clip_and_undefined (test_models.MetricsTest.test_micro_macro_rmse_clip_and_undefined) ... ok
+test_paired_direction_labels_identity_split_and_valid_r2 (test_models.MetricsTest.test_paired_direction_labels_identity_split_and_valid_r2) ... ok
+test_b0_median_by_category_b1_raw_and_lock (test_models.TrainingTest.test_b0_median_by_category_b1_raw_and_lock) ... ok
+test_checkpoint_restored_and_val_never_partial_fit (test_models.TrainingTest.test_checkpoint_restored_and_val_never_partial_fit) ... ok
+test_end_to_end_and_stable_saved_checkpoint (test_models.TrainingTest.test_end_to_end_and_stable_saved_checkpoint) ... ok
+test_proposal_prefix_and_penalty (test_models.TrainingTest.test_proposal_prefix_and_penalty) ... ok
+test_tiny_real_improvement_saved_below_patience_threshold (test_models.TrainingTest.test_tiny_real_improvement_saved_below_patience_threshold) ... ok
+test_empty_infeasible_and_unknown_maturity (test_split.SplitTest.test_empty_infeasible_and_unknown_maturity) ... ok
+test_equal_boundary_and_crossings (test_split.SplitTest.test_equal_boundary_and_crossings) ... ok
+test_exact_oracle_unequal_categories_and_crossing_parents (test_split.SplitTest.test_exact_oracle_unequal_categories_and_crossing_parents) ... ok
+test_exact_tie_more_rows_then_calendar_order (test_split.SplitTest.test_exact_tie_more_rows_then_calendar_order) ... ok
+test_no_targets_or_content_in_split (test_split.SplitTest.test_no_targets_or_content_in_split) ... ok
+test_parent_in_two_valid_periods_excluded_as_group (test_split.SplitTest.test_parent_in_two_valid_periods_excluded_as_group) ... ok
+
+----------------------------------------------------------------------
+Ran 30 tests in 6.164s
+
+OK
+BLOCKED /tmp/tmpyfp30ha9/مسیر فایل با فاصله/report.json
+BLOCKED /tmp/tmp72bwycx7/preflight.json
+demo /tmp/tmp5s234mt4/SYNTHETIC_TEST_ONLY

@@ -1,0 +1,330 @@
+{
+  "version": "phase3/1",
+  "family": "linear",
+  "category": "All_Beauty",
+  "arm": "S",
+  "fit_split": "train",
+  "source": {
+    "scope": "SYNTHETIC_TEST_ONLY",
+    "raw": "inputs/features.csv.gz",
+    "split_clock_sha256": "a2cae4b41d959e87c83d38b3139e4cac87c52a2c7f7202ebad3697ac5be4ef82"
+  },
+  "routing_sha256": "500040b985618b37b3f620149a939f5184c763a94c9c2775539ea6c5ad9c7f29",
+  "fit_rows": 14,
+  "columns": [
+    "rating_mean",
+    "rating_sd",
+    "rating_min",
+    "rating_max",
+    "rating_1_count",
+    "rating_2_count",
+    "rating_3_count",
+    "rating_4_count",
+    "rating_5_count",
+    "early_low_star_share",
+    "chronological_rating_1",
+    "chronological_rating_2",
+    "chronological_rating_3",
+    "chronological_rating_4",
+    "chronological_rating_5",
+    "rating_first_to_last_change",
+    "rating_position_slope",
+    "rating_position_fit_rmse",
+    "review_gap_1_days",
+    "review_gap_2_days",
+    "review_gap_3_days",
+    "review_gap_4_days",
+    "early_window_days",
+    "rating_day_slope",
+    "rating_day_fit_rmse",
+    "no_time_variation",
+    "verified_purchase_count",
+    "unverified_purchase_count",
+    "missing_purchase_count",
+    "verified_purchase_share"
+  ],
+  "output": [
+    "rating_mean",
+    "rating_sd",
+    "rating_min",
+    "rating_max",
+    "rating_1_count",
+    "rating_2_count",
+    "rating_3_count",
+    "rating_4_count",
+    "rating_5_count",
+    "early_low_star_share",
+    "chronological_rating_1",
+    "chronological_rating_2",
+    "chronological_rating_3",
+    "chronological_rating_4",
+    "chronological_rating_5",
+    "rating_first_to_last_change",
+    "rating_position_slope",
+    "rating_position_fit_rmse",
+    "rating_day_slope",
+    "rating_day_fit_rmse",
+    "verified_purchase_count",
+    "unverified_purchase_count",
+    "missing_purchase_count",
+    "verified_purchase_share__missing"
+  ],
+  "params": {
+    "rating_mean": {
+      "keep": true,
+      "indicator": false,
+      "missing": 0,
+      "pre_transform": "identity",
+      "fill": 3.0,
+      "center": 3.0,
+      "scale": 0.6718843437888484
+    },
+    "rating_sd": {
+      "keep": true,
+      "indicator": false,
+      "missing": 0,
+      "pre_transform": "identity",
+      "fill": 1.10108047486051,
+      "center": 1.10108047486051,
+      "scale": 0.3690436511476421
+    },
+    "rating_min": {
+      "keep": true,
+      "indicator": false,
+      "missing": 0,
+      "pre_transform": "identity",
+      "fill": 1.5,
+      "center": 1.5,
+      "scale": 0.7319250547113999
+    },
+    "rating_max": {
+      "keep": true,
+      "indicator": false,
+      "missing": 0,
+      "pre_transform": "identity",
+      "fill": 4.357142857142857,
+      "center": 4.357142857142857,
+      "scale": 0.717848258651492
+    },
+    "rating_1_count": {
+      "keep": true,
+      "indicator": false,
+      "missing": 0,
+      "pre_transform": "identity",
+      "fill": 0.9285714285714286,
+      "center": 0.9285714285714286,
+      "scale": 0.8835226340609272
+    },
+    "rating_2_count": {
+      "keep": true,
+      "indicator": false,
+      "missing": 0,
+      "pre_transform": "identity",
+      "fill": 0.8571428571428571,
+      "center": 0.8571428571428571,
+      "scale": 0.6388765649999398
+    },
+    "rating_3_count": {
+      "keep": true,
+      "indicator": false,
+      "missing": 0,
+      "pre_transform": "identity",
+      "fill": 1.3571428571428572,
+      "center": 1.3571428571428572,
+      "scale": 0.8949974347244049
+    },
+    "rating_4_count": {
+      "keep": true,
+      "indicator": false,
+      "missing": 0,
+      "pre_transform": "identity",
+      "fill": 1.0,
+      "center": 1.0,
+      "scale": 0.6546536707079771
+    },
+    "rating_5_count": {
+      "keep": true,
+      "indicator": false,
+      "missing": 0,
+      "pre_transform": "identity",
+      "fill": 0.8571428571428571,
+      "center": 0.8571428571428571,
+      "scale": 0.989743318610787
+    },
+    "early_low_star_share": {
+      "keep": true,
+      "indicator": false,
+      "missing": 0,
+      "pre_transform": "identity",
+      "fill": 0.3571428571428572,
+      "center": 0.3571428571428572,
+      "scale": 0.21618208500602223
+    },
+    "chronological_rating_1": {
+      "keep": true,
+      "indicator": false,
+      "missing": 0,
+      "pre_transform": "identity",
+      "fill": 2.142857142857143,
+      "center": 2.142857142857143,
+      "scale": 1.3014905113063284
+    },
+    "chronological_rating_2": {
+      "keep": true,
+      "indicator": false,
+      "missing": 0,
+      "pre_transform": "identity",
+      "fill": 3.0714285714285716,
+      "center": 3.0714285714285716,
+      "scale": 1.099628879881475
+    },
+    "chronological_rating_3": {
+      "keep": true,
+      "indicator": false,
+      "missing": 0,
+      "pre_transform": "identity",
+      "fill": 3.2142857142857144,
+      "center": 3.2142857142857144,
+      "scale": 1.4232042032265197
+    },
+    "chronological_rating_4": {
+      "keep": true,
+      "indicator": false,
+      "missing": 0,
+      "pre_transform": "identity",
+      "fill": 2.7142857142857144,
+      "center": 2.7142857142857144,
+      "scale": 1.3324827218698307
+    },
+    "chronological_rating_5": {
+      "keep": true,
+      "indicator": false,
+      "missing": 0,
+      "pre_transform": "identity",
+      "fill": 3.857142857142857,
+      "center": 3.857142857142857,
+      "scale": 0.8329931278350429
+    },
+    "rating_first_to_last_change": {
+      "keep": true,
+      "indicator": false,
+      "missing": 0,
+      "pre_transform": "identity",
+      "fill": 1.7142857142857142,
+      "center": 1.7142857142857142,
+      "scale": 1.3850513878332367
+    },
+    "rating_position_slope": {
+      "keep": true,
+      "indicator": false,
+      "missing": 0,
+      "pre_transform": "identity",
+      "fill": 0.3071428571428571,
+      "center": 0.3071428571428571,
+      "scale": 0.2963209787527362
+    },
+    "rating_position_fit_rmse": {
+      "keep": true,
+      "indicator": false,
+      "missing": 0,
+      "pre_transform": "identity",
+      "fill": 0.93688889977057,
+      "center": 0.93688889977057,
+      "scale": 0.3263815309915756
+    },
+    "review_gap_1_days": {
+      "keep": false,
+      "indicator": false,
+      "missing": 0,
+      "pre_transform": "log1p",
+      "fill": 0.6931471805599453
+    },
+    "review_gap_2_days": {
+      "keep": false,
+      "indicator": false,
+      "missing": 0,
+      "pre_transform": "log1p",
+      "fill": 0.6931471805599453
+    },
+    "review_gap_3_days": {
+      "keep": false,
+      "indicator": false,
+      "missing": 0,
+      "pre_transform": "log1p",
+      "fill": 0.6931471805599453
+    },
+    "review_gap_4_days": {
+      "keep": false,
+      "indicator": false,
+      "missing": 0,
+      "pre_transform": "log1p",
+      "fill": 0.6931471805599453
+    },
+    "early_window_days": {
+      "keep": false,
+      "indicator": false,
+      "missing": 0,
+      "pre_transform": "log1p",
+      "fill": 1.6094379124341
+    },
+    "rating_day_slope": {
+      "keep": true,
+      "indicator": false,
+      "missing": 0,
+      "pre_transform": "signed_log1p",
+      "fill": 0.24538492434774037,
+      "center": 0.24538492434774037,
+      "scale": 0.2277010012826045
+    },
+    "rating_day_fit_rmse": {
+      "keep": true,
+      "indicator": false,
+      "missing": 0,
+      "pre_transform": "identity",
+      "fill": 0.93688889977057,
+      "center": 0.93688889977057,
+      "scale": 0.3263815309915756
+    },
+    "no_time_variation": {
+      "keep": false,
+      "indicator": false,
+      "missing": 0,
+      "pre_transform": "identity",
+      "fill": 0.0
+    },
+    "verified_purchase_count": {
+      "keep": true,
+      "indicator": false,
+      "missing": 0,
+      "pre_transform": "identity",
+      "fill": 1.4285714285714286,
+      "center": 1.4285714285714286,
+      "scale": 0.9035079029052513
+    },
+    "unverified_purchase_count": {
+      "keep": true,
+      "indicator": false,
+      "missing": 0,
+      "pre_transform": "identity",
+      "fill": 2.142857142857143,
+      "center": 2.142857142857143,
+      "scale": 1.355261854357877
+    },
+    "missing_purchase_count": {
+      "keep": true,
+      "indicator": false,
+      "missing": 0,
+      "pre_transform": "identity",
+      "fill": 1.4285714285714286,
+      "center": 1.4285714285714286,
+      "scale": 2.258769757263128
+    },
+    "verified_purchase_share": {
+      "keep": false,
+      "indicator": true,
+      "missing": 4,
+      "pre_transform": "identity",
+      "fill": 0.4
+    }
+  }
+}

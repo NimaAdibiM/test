@@ -1,0 +1,161 @@
+{
+  "version": "phase3/1",
+  "algorithm_sha256": "07da9ff2715876670ba1943227eac3fe3c0f466e764e008ce0ff1696175ff9a3",
+  "input_clocks_sha256": "a2cae4b41d959e87c83d38b3139e4cac87c52a2c7f7202ebad3697ac5be4ef82",
+  "key": [
+    "category",
+    "parent_asin"
+  ],
+  "coverage_end_utc_ms": 1609459200000,
+  "bounds_ms": [
+    1580515200000,
+    1588291200000
+  ],
+  "bounds_utc": [
+    "2020-02-01T00:00:00.000Z",
+    "2020-05-01T00:00:00.000Z"
+  ],
+  "objective": 0.0,
+  "exact_score": [
+    0,
+    1600
+  ],
+  "tie": "min exact objective, max retained rows, earliest b1 then b2",
+  "pairs": 15,
+  "feasible_pairs": 9,
+  "categories": {
+    "All_Beauty": {
+      "eligible": 20,
+      "parts": {
+        "train": {
+          "rows": 14,
+          "parents": 14,
+          "fraction_of_eligible": 0.7
+        },
+        "validation": {
+          "rows": 3,
+          "parents": 3,
+          "fraction_of_eligible": 0.15,
+          "below_planning_738": true
+        },
+        "test": {
+          "rows": 3,
+          "parents": 3,
+          "fraction_of_eligible": 0.15,
+          "below_planning_738": true
+        },
+        "excluded": {
+          "rows": 0,
+          "parents": 0,
+          "fraction_of_eligible": 0.0
+        }
+      }
+    },
+    "Appliances": {
+      "eligible": 20,
+      "parts": {
+        "train": {
+          "rows": 14,
+          "parents": 14,
+          "fraction_of_eligible": 0.7
+        },
+        "validation": {
+          "rows": 3,
+          "parents": 3,
+          "fraction_of_eligible": 0.15,
+          "below_planning_738": true
+        },
+        "test": {
+          "rows": 3,
+          "parents": 3,
+          "fraction_of_eligible": 0.15,
+          "below_planning_738": true
+        },
+        "excluded": {
+          "rows": 0,
+          "parents": 0,
+          "fraction_of_eligible": 0.0
+        }
+      }
+    },
+    "Beauty_and_Personal_Care": {
+      "eligible": 20,
+      "parts": {
+        "train": {
+          "rows": 14,
+          "parents": 14,
+          "fraction_of_eligible": 0.7
+        },
+        "validation": {
+          "rows": 3,
+          "parents": 3,
+          "fraction_of_eligible": 0.15,
+          "below_planning_738": true
+        },
+        "test": {
+          "rows": 3,
+          "parents": 3,
+          "fraction_of_eligible": 0.15,
+          "below_planning_738": true
+        },
+        "excluded": {
+          "rows": 0,
+          "parents": 0,
+          "fraction_of_eligible": 0.0
+        }
+      }
+    },
+    "Electronics": {
+      "eligible": 20,
+      "parts": {
+        "train": {
+          "rows": 14,
+          "parents": 14,
+          "fraction_of_eligible": 0.7
+        },
+        "validation": {
+          "rows": 3,
+          "parents": 3,
+          "fraction_of_eligible": 0.15,
+          "below_planning_738": true
+        },
+        "test": {
+          "rows": 3,
+          "parents": 3,
+          "fraction_of_eligible": 0.15,
+          "below_planning_738": true
+        },
+        "excluded": {
+          "rows": 0,
+          "parents": 0,
+          "fraction_of_eligible": 0.0
+        }
+      }
+    }
+  },
+  "exclusions": [],
+  "parts": {
+    "train": {
+      "rows": 56,
+      "parents": 53
+    },
+    "validation": {
+      "rows": 12,
+      "parents": 12
+    },
+    "test": {
+      "rows": 12,
+      "parents": 12
+    },
+    "excluded": {
+      "rows": 0,
+      "parents": 0
+    }
+  },
+  "rows": 80,
+  "global_parents": 77,
+  "overlap_parents": 0,
+  "scope": "SYNTHETIC_TEST_ONLY",
+  "official_split": "LOCKED",
+  "historical_overlap": "not_applicable_synthetic"
+}

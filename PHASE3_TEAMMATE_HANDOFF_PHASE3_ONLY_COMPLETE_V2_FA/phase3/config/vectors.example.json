@@ -1,0 +1,19 @@
+{
+  "version": "phase3/1",
+  "scope": "full",
+  "model": "intfloat/multilingual-e5-small",
+  "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+  "model_files_hash": "ed4729c272235ccebd8d7c887b2a97d203cf2835dae956e59fe203c58faf9950",
+  "prefix": "query: ",
+  "frozen": true,
+  "aggregation": "E5_M_l2",
+  "dimensions": 384,
+  "window": "first_five_valid_observed",
+  "vector_sha256": null,
+  "cohort_sha256": {
+    "All_Beauty": null,
+    "Appliances": null,
+    "Beauty_and_Personal_Care": null,
+    "Electronics": null
+  }
+}

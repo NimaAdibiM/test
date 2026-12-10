@@ -1,0 +1,25 @@
+{
+  "scope": null,
+  "source_version": null,
+  "coverage_end_utc_ms": null,
+  "coverage_source": null,
+  "manifest_sha256": null,
+  "reviewed_features_sha256": null,
+  "phase1_keys": null,
+  "phase1_keys_sha256": null,
+  "phase2_keys": null,
+  "phase2_keys_sha256": null,
+  "cohort_policy": null,
+  "policy_record": null,
+  "approved_by": null,
+  "acknowledge_unresolved_101": false,
+  "exposure_review": {
+    "source_manifest": null,
+    "assignments_sha256": null,
+    "history_keys_sha256": null,
+    "test_overlap_parents": null,
+    "action": null,
+    "decision_record": null,
+    "approved_by": null
+  }
+}

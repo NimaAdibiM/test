@@ -1,0 +1,42 @@
+{
+  "version": "phase3/1",
+  "handoff_members_checked": 673,
+  "handoff_mismatches": [],
+  "legacy_members_checked": 115,
+  "legacy_mismatches": [],
+  "extra_outside_phase3": [],
+  "current_handoff_prepare_tables": [],
+  "historical_archive_matching_basenames": [
+    "real_inputs/representation_audit/samples/balanced/features_scaled.csv.gz",
+    "real_inputs/representation_audit/samples/balanced/reviews_cohort.jsonl",
+    "real_inputs/representation_audit/samples/balanced/text_documents.csv.gz"
+  ],
+  "historical_counts": {
+    "All_Beauty": {
+      "phase1": 8370,
+      "phase2": 8370,
+      "delta": 0,
+      "conflict_excluded": 0
+    },
+    "Appliances": {
+      "phase1": 17878,
+      "phase2": 17879,
+      "delta": 1,
+      "conflict_excluded": 1
+    },
+    "Beauty_and_Personal_Care": {
+      "phase1": 189217,
+      "phase2": 189261,
+      "delta": 44,
+      "conflict_excluded": 44
+    },
+    "Electronics": {
+      "phase1": 302141,
+      "phase2": 302197,
+      "delta": 56,
+      "conflict_excluded": 56
+    }
+  },
+  "a02_id_level_verification": "BLOCKED",
+  "scope": "document_and_file_identity_only"
+}

@@ -1,0 +1,95 @@
+{
+  "version": "phase3/1",
+  "root": "../source/03_PHASE2_CURRENT/data_preparation/output",
+  "mode": "full",
+  "files": {
+    "features.csv.gz": {
+      "exists": false
+    },
+    "labels.csv.gz": {
+      "exists": false
+    },
+    "text_documents.csv.gz": {
+      "exists": false
+    },
+    "feature_contract.json": {
+      "exists": false
+    },
+    "manifest.json": {
+      "exists": false
+    },
+    "run_summary.json": {
+      "exists": false
+    },
+    "features_scaled.csv.gz": {
+      "exists": false
+    },
+    "scaler_train.json": {
+      "exists": false
+    },
+    "review_stage/All_Beauty/reviews_cohort.jsonl": {
+      "exists": false
+    },
+    "review_stage/Appliances/reviews_cohort.jsonl": {
+      "exists": false
+    },
+    "review_stage/Beauty_and_Personal_Care/reviews_cohort.jsonl": {
+      "exists": false
+    },
+    "review_stage/Electronics/reviews_cohort.jsonl": {
+      "exists": false
+    }
+  },
+  "status": "BLOCKED",
+  "scope": "unverified",
+  "problems": [
+    "Missing: features.csv.gz",
+    "Missing: labels.csv.gz",
+    "Missing: text_documents.csv.gz",
+    "Missing: feature_contract.json",
+    "Missing: manifest.json",
+    "Missing: run_summary.json"
+  ],
+  "verified_rows": false,
+  "official_split": "LOCKED",
+  "test": "LOCKED",
+  "A02": {
+    "phase1": {
+      "All_Beauty": 8370,
+      "Appliances": 17878,
+      "Beauty_and_Personal_Care": 189217,
+      "Electronics": 302141
+    },
+    "phase2": {
+      "All_Beauty": 8370,
+      "Appliances": 17879,
+      "Beauty_and_Personal_Care": 189261,
+      "Electronics": 302197
+    },
+    "conflict_excluded": {
+      "All_Beauty": 0,
+      "Appliances": 1,
+      "Beauty_and_Personal_Care": 44,
+      "Electronics": 56
+    },
+    "identifier_match": "UNVERIFIED",
+    "options": [
+      "phase1_conflict_exclusion",
+      "phase2_retention"
+    ]
+  },
+  "A03": {
+    "historical_sample": 512,
+    "new_test_overlap": "UNKNOWN"
+  },
+  "raw_inventory": {
+    "All_Beauty.jsonl": false,
+    "meta_All_Beauty.jsonl": false,
+    "Appliances.jsonl": false,
+    "meta_Appliances.jsonl": false,
+    "Beauty_and_Personal_Care.jsonl": false,
+    "meta_Beauty_and_Personal_Care.jsonl": false,
+    "Electronics.jsonl": false,
+    "meta_Electronics.jsonl": false
+  }
+}

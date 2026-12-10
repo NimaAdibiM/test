@@ -1,0 +1,65 @@
+{
+  "key_columns": [
+    "category",
+    "parent_asin",
+    "split"
+  ],
+  "blocks": {
+    "rating": [
+      "rating_mean",
+      "rating_sd",
+      "rating_min",
+      "rating_max",
+      "rating_1_count",
+      "rating_2_count",
+      "rating_3_count",
+      "rating_4_count",
+      "rating_5_count",
+      "early_low_star_share"
+    ],
+    "timing": [
+      "chronological_rating_1",
+      "chronological_rating_2",
+      "chronological_rating_3",
+      "chronological_rating_4",
+      "chronological_rating_5",
+      "rating_first_to_last_change",
+      "rating_position_slope",
+      "rating_position_fit_rmse",
+      "review_gap_1_days",
+      "review_gap_2_days",
+      "review_gap_3_days",
+      "review_gap_4_days",
+      "early_window_days",
+      "rating_day_slope",
+      "rating_day_fit_rmse",
+      "no_time_variation"
+    ],
+    "purchase": [
+      "verified_purchase_count",
+      "unverified_purchase_count",
+      "missing_purchase_count",
+      "verified_purchase_share"
+    ],
+    "text": [
+      "title_missing_count",
+      "body_missing_count",
+      "both_text_missing_count",
+      "all_early_text_missing",
+      "title_chars_mean",
+      "title_chars_max",
+      "title_words_mean",
+      "body_chars_mean",
+      "body_chars_max",
+      "body_words_mean"
+    ]
+  },
+  "numeric_pre_transforms_before_scaling": {
+    "review_gap_1_days": "log1p",
+    "review_gap_2_days": "log1p",
+    "review_gap_3_days": "log1p",
+    "review_gap_4_days": "log1p",
+    "early_window_days": "log1p",
+    "rating_day_slope": "signed_log1p"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "version": "phase3/1",
+  "family": "linear",
+  "category": "Electronics",
+  "arm": "B2",
+  "fit_split": "train",
+  "source": {
+    "scope": "SYNTHETIC_TEST_ONLY",
+    "raw": "inputs/features.csv.gz",
+    "split_clock_sha256": "a2cae4b41d959e87c83d38b3139e4cac87c52a2c7f7202ebad3697ac5be4ef82"
+  },
+  "routing_sha256": "500040b985618b37b3f620149a939f5184c763a94c9c2775539ea6c5ad9c7f29",
+  "fit_rows": 14,
+  "columns": [
+    "early_low_star_share",
+    "rating_mean",
+    "rating_sd"
+  ],
+  "output": [
+    "early_low_star_share",
+    "rating_mean",
+    "rating_sd"
+  ],
+  "params": {
+    "early_low_star_share": {
+      "keep": true,
+      "indicator": false,
+      "missing": 0,
+      "pre_transform": "identity",
+      "fill": 0.3714285714285715,
+      "center": 0.3714285714285715,
+      "scale": 0.19794866372215741
+    },
+    "rating_mean": {
+      "keep": true,
+      "indicator": false,
+      "missing": 0,
+      "pre_transform": "identity",
+      "fill": 2.999999999999999,
+      "center": 2.999999999999999,
+      "scale": 0.6233549779791837
+    },
+    "rating_sd": {
+      "keep": true,
+      "indicator": false,
+      "missing": 0,
+      "pre_transform": "identity",
+      "fill": 1.1453743435395907,
+      "center": 1.1453743435395907,
+      "scale": 0.2664108781908022
+    }
+  }
+}

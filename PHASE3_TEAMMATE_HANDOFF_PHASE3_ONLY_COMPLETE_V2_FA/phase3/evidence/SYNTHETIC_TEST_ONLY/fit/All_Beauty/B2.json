@@ -1,0 +1,53 @@
+{
+  "version": "phase3/1",
+  "family": "linear",
+  "category": "All_Beauty",
+  "arm": "B2",
+  "fit_split": "train",
+  "source": {
+    "scope": "SYNTHETIC_TEST_ONLY",
+    "raw": "inputs/features.csv.gz",
+    "split_clock_sha256": "a2cae4b41d959e87c83d38b3139e4cac87c52a2c7f7202ebad3697ac5be4ef82"
+  },
+  "routing_sha256": "500040b985618b37b3f620149a939f5184c763a94c9c2775539ea6c5ad9c7f29",
+  "fit_rows": 14,
+  "columns": [
+    "early_low_star_share",
+    "rating_mean",
+    "rating_sd"
+  ],
+  "output": [
+    "early_low_star_share",
+    "rating_mean",
+    "rating_sd"
+  ],
+  "params": {
+    "early_low_star_share": {
+      "keep": true,
+      "indicator": false,
+      "missing": 0,
+      "pre_transform": "identity",
+      "fill": 0.3571428571428572,
+      "center": 0.3571428571428572,
+      "scale": 0.21618208500602223
+    },
+    "rating_mean": {
+      "keep": true,
+      "indicator": false,
+      "missing": 0,
+      "pre_transform": "identity",
+      "fill": 3.0,
+      "center": 3.0,
+      "scale": 0.6718843437888484
+    },
+    "rating_sd": {
+      "keep": true,
+      "indicator": false,
+      "missing": 0,
+      "pre_transform": "identity",
+      "fill": 1.10108047486051,
+      "center": 1.10108047486051,
+      "scale": 0.3690436511476421
+    }
+  }
+}

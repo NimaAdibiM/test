@@ -1,0 +1,105 @@
+{
+  "scope": "SYNTHETIC_TEST_ONLY",
+  "arms": {
+    "All_Beauty/B2": {
+      "validation_rows": 3,
+      "new_missing": {},
+      "columns": 3
+    },
+    "All_Beauty/S": {
+      "validation_rows": 3,
+      "new_missing": {},
+      "columns": 24
+    },
+    "All_Beauty/T": {
+      "validation_rows": 3,
+      "new_missing": {},
+      "columns": 390
+    },
+    "All_Beauty/ST": {
+      "validation_rows": 3,
+      "new_missing": {},
+      "columns": 414
+    },
+    "All_Beauty/B2+T": {
+      "validation_rows": 3,
+      "new_missing": {},
+      "columns": 393
+    },
+    "Appliances/B2": {
+      "validation_rows": 3,
+      "new_missing": {},
+      "columns": 3
+    },
+    "Appliances/S": {
+      "validation_rows": 3,
+      "new_missing": {},
+      "columns": 24
+    },
+    "Appliances/T": {
+      "validation_rows": 3,
+      "new_missing": {},
+      "columns": 390
+    },
+    "Appliances/ST": {
+      "validation_rows": 3,
+      "new_missing": {},
+      "columns": 414
+    },
+    "Appliances/B2+T": {
+      "validation_rows": 3,
+      "new_missing": {},
+      "columns": 393
+    },
+    "Beauty_and_Personal_Care/B2": {
+      "validation_rows": 3,
+      "new_missing": {},
+      "columns": 3
+    },
+    "Beauty_and_Personal_Care/S": {
+      "validation_rows": 3,
+      "new_missing": {},
+      "columns": 24
+    },
+    "Beauty_and_Personal_Care/T": {
+      "validation_rows": 3,
+      "new_missing": {},
+      "columns": 390
+    },
+    "Beauty_and_Personal_Care/ST": {
+      "validation_rows": 3,
+      "new_missing": {},
+      "columns": 414
+    },
+    "Beauty_and_Personal_Care/B2+T": {
+      "validation_rows": 3,
+      "new_missing": {},
+      "columns": 393
+    },
+    "Electronics/B2": {
+      "validation_rows": 3,
+      "new_missing": {},
+      "columns": 3
+    },
+    "Electronics/S": {
+      "validation_rows": 3,
+      "new_missing": {},
+      "columns": 24
+    },
+    "Electronics/T": {
+      "validation_rows": 3,
+      "new_missing": {},
+      "columns": 390
+    },
+    "Electronics/ST": {
+      "validation_rows": 3,
+      "new_missing": {},
+      "columns": 414
+    },
+    "Electronics/B2+T": {
+      "validation_rows": 3,
+      "new_missing": {},
+      "columns": 393
+    }
+  }
+}

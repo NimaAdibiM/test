@@ -1,0 +1,16 @@
+{
+  "version": "phase3/1",
+  "scope": "SYNTHETIC_TEST_ONLY",
+  "model": "intfloat/multilingual-e5-small",
+  "revision": "0000000000000000000000000000000000000000",
+  "dimensions": 384,
+  "window": "first_five_valid_observed",
+  "aggregation": "E5_M_l2",
+  "cohort_sha256": {
+    "All_Beauty": "3354351431186681cc98838e33dcf9c2f9ac7c5da0b877cacc6bc74f82844c29",
+    "Appliances": "72915669e904ec9e2cff2574ea7ee303718942746f1fb9efb01160d5fd454a77",
+    "Beauty_and_Personal_Care": "da997778c5bf4ff2e3197af2f766c405333c5521d958db86a21b5ec0b01280b4",
+    "Electronics": "3d60850c7a74747c80a384092ab521f0b754ad5ead9d670baffabf9f9a474521"
+  },
+  "vector_sha256": "c5f47b7aea5f2cc1962b87f5dbd1a1e96a5e4935153c5f647d8b015e3d8626ed"
+}

@@ -1,0 +1,69 @@
+{
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.12.16",
+  "dependencies": {
+    "pandas": "2.2.3",
+    "numpy": "2.3.5",
+    "scikit-learn": "1.8.0",
+    "scipy": "1.17.0",
+    "joblib": "1.5.3",
+    "threadpoolctl": "3.6.0",
+    "python-dateutil": "4.0.0",
+    "pytz": "2026.6",
+    "tzdata": "2026.6"
+  },
+  "native_windows_run": false,
+  "fixture_seed": 42,
+  "runs": [
+    {
+      "command": [
+        "python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "phase3/tests",
+        "-v"
+      ],
+      "utc": "2026-12-10T09:48:39.152930+00:00",
+      "seconds": 8.203,
+      "exit_code": 0,
+      "passed": 30,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "unittest_seconds": 6.164
+    },
+    {
+      "command": [
+        "python",
+        "-m",
+        "phase3",
+        "demo",
+        "--out",
+        "phase3/evidence/SYNTHETIC_TEST_ONLY"
+      ],
+      "utc": "2026-12-10T09:48:47.357090+00:00",
+      "seconds": 4.98,
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "python",
+        "-m",
+        "phase3",
+        "preflight",
+        "--root",
+        "../source/03_PHASE2_CURRENT/data_preparation/output",
+        "--raw-root",
+        "../source/03_PHASE2_CURRENT/data/raw",
+        "--full",
+        "--report",
+        "phase3/evidence/input_audit/recorded_preflight.json"
+      ],
+      "utc": "2026-12-10T09:48:52.338432+00:00",
+      "seconds": 1.541,
+      "exit_code": 2
+    }
+  ]
+}
